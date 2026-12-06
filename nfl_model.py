@@ -40,9 +40,13 @@ FIRST_SEASON = 2016     # first data season; 2017 onward can train
 FIRST_TEST = 2019
 HALF_LIFE = 8.0         # games
 OFFSEASON_GAMES = 6.0   # the summer decays a rating like this many games
-QB_PRIOR = -0.02        # EPA per dropback for a QB with no record
+# QB settings changed 2026-12-06 after Huntley rated over Herbert and an unknown
+# Miami starter over Daniel Jones. Walk-forward 2019-2026: 64.8% / Brier 0.2194
+# at (-0.02, 300) -> 65.4% / 0.2183 here; Brier fell steadily with a longer
+# memory and a lower prior. Inside the +-1.1pp noise, best of a 12-cell grid.
+QB_PRIOR = -0.15        # EPA per dropback for a QB with no record (backups are bad)
 QB_PRIOR_WEIGHT = 150.0 # dropbacks
-QB_HALF_LIFE = 300.0    # dropbacks
+QB_HALF_LIFE = 1200.0   # dropbacks: about three seasons, so a slump doesn't erase a career
 SNAP_WINDOW = 8         # games a player's snap share is averaged over
 RIDGE = 5.0
 

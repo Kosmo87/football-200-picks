@@ -2,7 +2,8 @@ name: NFL weekly picks
 
 # Thursday morning: every game's winner from nfl_model, emailed and
 # frozen in data/archive/nfl_weekly.ndjson. Tuesday: those picks graded
-# against nflverse's final scores and emailed.
+# against nflverse's final scores and emailed. Sunday 10:00/11:30 ET and
+# Monday 3pm ET: re-run on the latest starters, email only flipped picks.
 #
 # The clock is netlify/functions/fault-watch-trigger.mjs, which dispatches
 # this at the times below; GitHub's own cron ran the first Thursday 7.5 hours
@@ -18,12 +19,15 @@ on:
     - cron: "0 13 * * 2"
     - cron: "0 15 * * 2"
     - cron: "30 18 * * 2"
+    - cron: "0 15 * * 0"
+    - cron: "30 16 * * 0"
+    - cron: "0 20 * * 1"
   workflow_dispatch:
     inputs:
       mode:
-        description: "auto (by weekday), picks, results, or preview (print this week's picks, send nothing)"
+        description: "auto (by weekday), picks, results, recheck, or preview (print this week's picks, send nothing)"
         type: choice
-        options: [auto, picks, results, preview]
+        options: [auto, picks, results, recheck, preview]
         default: auto
       force:
         description: "Send again even if this week was already sent"
@@ -84,7 +88,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/archive/nfl_weekly.ndjson data/archive/nfl_weekly_sent.json 2>/dev/null || true
+          git add data/archive/nfl_weekly.ndjson data/archive/nfl_weekly_sent.json data/archive/nfl_weekly_recheck.ndjson 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "Nothing new."
             exit 0

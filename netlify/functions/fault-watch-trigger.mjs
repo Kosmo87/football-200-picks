@@ -17,7 +17,9 @@ const WORKFLOW = "fault-watch.yml";
 // is the pick list, Tuesday the results. The job marks what it has sent, so
 // the later times are no-ops once one gets through.
 const WEEKLY = "nfl-weekly.yml";
-const WEEKLY_AT = [[4, 11, 30], [4, 12, 30], [4, 13, 30], [2, 13, 0], [2, 15, 0], [2, 18, 30]];
+// Sunday 15:00/16:30 and Monday 20:00 UTC: the re-check on the latest starters.
+const WEEKLY_AT = [[4, 11, 30], [4, 12, 30], [4, 13, 30], [2, 13, 0], [2, 15, 0], [2, 18, 30],
+  [0, 15, 0], [0, 16, 30], [1, 20, 0]];
 
 export function weeklyDue(now) {
   const m = now.getUTCHours() * 60 + now.getUTCMinutes();

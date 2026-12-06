@@ -121,6 +121,26 @@ def test_email_bolds_the_pick_and_escapes():
     assert "&lt;over&gt;" in h and "footer" in h
 
 
+def test_recheck_flags_flips_and_qb_changes():
+    old = [dict(_pick("a", "NYJ", 0.4, gameday="2026-11-15"), reason="Willis over Jones at QB (0.08 EPA/dropback)"),
+           dict(_pick("b", "KC", 0.7, gameday="2026-11-15"), away_qb="Geno Smith", home_qb="Patrick Mahomes"),
+           _pick("c", "KC", 0.7, gameday="2026-11-12")]
+    new = [dict(_pick("a", "KC", 0.6, gameday="2026-11-15"), away_qb="Kyle McCord", home_qb="Daniel Jones"),
+           dict(_pick("b", "KC", 0.7, gameday="2026-11-15"), away_qb="Geno Smith", home_qb="Patrick Mahomes"),
+           _pick("c", "NYJ", 0.3, gameday="2026-11-12")]
+    rows = {r["game_id"]: r for r in W.recheck(old, new, "2026-11-15")}
+    assert set(rows) == {"a", "b"}, "a game already played is never re-checked"
+    assert rows["a"]["flipped"] and rows["a"]["was"] == "NYJ" and rows["a"]["qb_changed"] == ["not Willis"]
+    assert not rows["b"]["flipped"] and rows["b"]["qb_changed"] == []
+    t = W.recheck_text([rows["a"]])
+    assert t.startswith("NFL PICK CHANGE Week 10: 1 pick flipped") and "now KC" in t and "was NYJ" in t
+
+
+def test_picks_text_calls_underdog_picks_leans():
+    assert "leans" in W.picks_text([_pick("a", "NYJ", 0.45)])
+    assert "leans" not in W.picks_text([_pick("a", "KC", 0.65)])
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in list(globals().items()):

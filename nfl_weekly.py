@@ -15,7 +15,15 @@ the largest one pulling the other way when it is big enough to matter.
 
     python nfl_weekly.py --picks              # this week's list, printed
     python nfl_weekly.py --results            # last picked week, graded
-    python nfl_weekly.py --auto --send        # what CI runs: Thu picks, Tue results
+    python nfl_weekly.py --recheck            # Sun/Mon: re-run with the latest starters
+    python nfl_weekly.py --auto --send        # what CI runs: Thu picks, Sun/Mon recheck, Tue results
+
+THE RE-CHECK (2026-12-06). Thursday's starters are nflverse's projections, and
+5 of 34 named QBs had changed by kickoff in weeks 10-12; MIA @ IND (week 10)
+flipped to the winner on the real starter. Sunday and Monday morning the model
+runs again on fresh games.csv + the final injury report, for games not yet
+played, and emails only the picks that changed. Thursday's rows stay frozen;
+re-checks go to their own log, so both lists are graded.
 """
 
 from __future__ import annotations
@@ -29,6 +37,7 @@ from typing import Dict, List, Optional
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(ROOT, "data", "archive", "nfl_weekly.ndjson")
 SENT = os.path.join(ROOT, "data", "archive", "nfl_weekly_sent.json")
+RECHECK = os.path.join(ROOT, "data", "archive", "nfl_weekly_recheck.ndjson")
 # A factor pulling against the pick is named when it is at least this big, in
 # log-odds (0.15 is about 4 points of win chance near a coin flip).
 AGAINST_MIN = 0.15
@@ -94,8 +103,51 @@ def build(F, season: int, week: int, now: datetime) -> List[dict]:
                      "gameday": r.gameday, "away": r.away, "home": r.home,
                      "pick": r.pick, "win_pct": round(float(r.win_pct), 3),
                      "market_pct": None if mkt != mkt else round(float(mkt), 3),
+                     "away_qb": _str(r.away_qb), "home_qb": _str(r.home_qb),
                      "reason": reasons(r, b, mu, sd), "made_at": now.isoformat()})
     return rows
+
+
+def _str(x) -> Optional[str]:
+    return x if isinstance(x, str) else None
+
+
+def recheck(old: List[dict], new: List[dict], today: str) -> List[dict]:
+    """The rebuilt rows for games not played before `today`, each marked with
+    `was` (Thursday's pick), `flipped`, and `qb_changed` (surnames that are not
+    who Thursday assumed). Thursday rows from before QB names were stored fall
+    back to the names in the reason."""
+    import re
+    by = {r["game_id"]: r for r in old}
+    out = []
+    for n in new:
+        o = by.get(n["game_id"])
+        if o is None or n["gameday"] < today:
+            continue
+        then = {o.get("away_qb"), o.get("home_qb")} - {None}
+        if then:
+            changed = [_qb_last(q) for q in (n.get("away_qb"), n.get("home_qb")) if q and q not in then]
+        else:
+            named = re.findall(r"(\S+) over (\S+) at QB", o["reason"])
+            now_names = f"{n.get('away_qb')} {n.get('home_qb')}"
+            changed = [f"not {x}" for x in (named[0] if named else ()) if x not in now_names]
+        out.append(dict(n, was=o["pick"], was_pct=o["win_pct"],
+                        flipped=n["pick"] != o["pick"], qb_changed=changed))
+    return out
+
+
+def recheck_text(rows: List[dict]) -> str:
+    flips = [r for r in rows if r["flipped"]]
+    lines = [f"NFL PICK CHANGE Week {rows[0]['week']}: {len(flips)} "
+             f"pick{'s' if len(flips) != 1 else ''} flipped since Thursday"]
+    for r in flips:
+        why = f"; QB change ({', '.join(r['qb_changed'])})" if r["qb_changed"] else ""
+        mkt = r["market_pct"]
+        vs = "mkt n/a" if mkt is None else f"mkt {mkt*100:.0f}%" + (", underdog" if mkt < 0.5 else "")
+        lines.append(f"{r['away']} @ {r['home']}: now {r['pick']} {r['win_pct']*100:.0f}% ({vs}), "
+                     f"was {r['was']} {r['was_pct']*100:.0f}% - {r['reason']}{why}")
+    lines.append("Latest starters and final injury report. Thursday's list still stands for the record.")
+    return "\n".join(lines)
 
 
 def upcoming_week(F, today: date) -> Optional[tuple]:
@@ -145,7 +197,10 @@ def picks_text(rows: List[dict]) -> str:
             vs = f"mkt {mkt*100:.0f}%"
         lines.append(f"{r['away']} @ {r['home']}: {r['pick']} {r['win_pct']*100:.0f}% ({vs}) "
                      f"- {r['reason']}")
-    lines.append("Metrics only (margin, QB, injuries, home). Injury reports as of Thursday.")
+    if any(r["market_pct"] is not None and r["market_pct"] < 0.5 for r in rows):
+        lines.append("Underdog picks are leans: they win 44-46% in the 2019-26 backtest.")
+    lines.append("Metrics only (margin, QB, injuries, home). Injury reports as of Thursday; "
+                 "re-checked Sunday morning, you hear only if a pick flips.")
     return "\n".join(lines)
 
 
@@ -193,10 +248,57 @@ def results_text(week_rows: List[dict], season_rows: List[dict]) -> str:
     dis = [x for x in done if x.get("market_pct") is not None and x["market_pct"] < 0.5]
     if dis:
         lines.append(f"Picked the underdog: {_wl(dis)}")
+    rc = [x for x in grade(_recheck_latest(w), _games()) if x["result"] is not None] if _games else []
+    if rc:
+        lines.append(f"Re-checked list (latest starters): {_wl(rc)}")
     sdone = [x for x in season_rows if x["result"] is not None]
     sfav = [x for x in sdone if "fav_won" in x]
     lines.append(f"Season: {_wl(sdone)} (market favorites {_wl(sfav, 'fav_won')})")
     return "\n".join(lines)
+
+
+_games = None   # set by do_results so results_text can grade the re-check
+
+
+def _recheck_latest(week: int, path: Optional[str] = None) -> List[dict]:
+    """Last re-check row per game for a week."""
+    last = {}
+    for r in load_log(path or RECHECK):
+        if r["week"] == week:
+            last[r["game_id"]] = r
+    return list(last.values())
+
+
+def do_recheck(F, now: datetime, send: bool, force: bool = False) -> int:
+    today = _et_today(now).isoformat()
+    log = load_log()
+    weeks = sorted({(r["season"], r["week"]) for r in log
+                    if r["gameday"] >= today})
+    if not weeks:
+        print("no picked games left to re-check")
+        return 0
+    wk = weeks[0]
+    old = [r for r in log if (r["season"], r["week"]) == wk]
+    rows = recheck(old, build(F, wk[0], wk[1], now), today)
+    for r in rows:
+        tag = "FLIP" if r["flipped"] else "same"
+        print(f"{tag} {r['away']} @ {r['home']}: {r['was']} -> {r['pick']} {r['win_pct']*100:.0f}%"
+              + (f"  QB {r['qb_changed']}" if r["qb_changed"] else ""))
+    if not send:
+        return 0
+    with open(RECHECK, "a") as f:
+        for r in rows:
+            f.write(json.dumps(r) + "\n")
+    sent = _sent()
+    new = [r for r in rows if r["flipped"]
+           and (force or f"flip|{r['game_id']}|{r['pick']}" not in sent)]
+    if new:
+        text = recheck_text(new)
+        print(text)
+        if _push(text):
+            for r in new:
+                _mark(f"flip|{r['game_id']}|{r['pick']}", now)
+    return 0
 
 
 def do_picks(F, now: datetime, send: bool, force: bool = False) -> int:
@@ -234,6 +336,8 @@ def do_results(F, now: datetime, send: bool, force: bool = False) -> int:
         return 0
     wk = todo[-1]
     import nfl_model as M
+    global _games
+    _games = lambda: M.load_games(refresh=False)  # noqa: E731
     graded = grade(log, M.load_games(refresh=False))
     week_rows = [x for x in graded if (x["season"], x["week"]) == wk]
     season_rows = [x for x in graded if x["season"] == wk[0]]
@@ -279,7 +383,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("--picks", action="store_true")
     ap.add_argument("--results", action="store_true")
-    ap.add_argument("--auto", action="store_true", help="Thursday: picks; Tuesday: results")
+    ap.add_argument("--recheck", action="store_true")
+    ap.add_argument("--auto", action="store_true", help="Thu picks; Sun/Mon recheck; Tue results")
     ap.add_argument("--send", action="store_true")
     ap.add_argument("--force", action="store_true", help="send again even if already sent")
     a = ap.parse_args()
@@ -288,7 +393,8 @@ def main() -> int:
     day = _et_today(now).weekday()
     do_p = a.picks or (a.auto and day == 3)
     do_r = a.results or (a.auto and day == 1)
-    if not (do_p or do_r):
+    do_c = a.recheck or (a.auto and day in (6, 0))
+    if not (do_p or do_r or do_c):
         print("nothing to do today")
         return 0
     F = M.load_all()
@@ -296,6 +402,8 @@ def main() -> int:
         do_picks(F, now, a.send, a.force)
     if do_r:
         do_results(F, now, a.send, a.force)
+    if do_c:
+        do_recheck(F, now, a.send, a.force)
     return 0
 
 
