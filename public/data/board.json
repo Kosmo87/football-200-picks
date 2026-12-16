@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:43:46+00:00",
+  "generated_at": "2026-12-16T06:36:58+00:00",
   "season": 2026,
   "leagues": {
     "NFL": {
@@ -13,16 +13,16 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": 11.5,
-          "spread_details": "SF -11.5",
-          "total": 49.5,
+          "spread": 10.5,
+          "spread_details": "SF -10.5",
+          "total": 50.5,
           "home": {
             "id": "24",
             "name": "Los Angeles Chargers",
             "abbr": "LAC",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
             "elo": 1363.6,
-            "moneyline": 501
+            "moneyline": 470
           },
           "away": {
             "id": "25",
@@ -30,7 +30,7 @@
             "abbr": "SF",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
             "elo": 1735.9,
-            "moneyline": -690
+            "moneyline": -640
           },
           "legs": [
             {
@@ -38,10 +38,10 @@
               "team_id": "25",
               "team_name": "San Francisco 49ers",
               "team_abbr": "SF",
-              "odds": -690,
+              "odds": -640,
               "model_prob": 0.87456,
-              "implied_prob": 0.83998,
-              "edge_pp": 3.458099,
+              "implied_prob": 0.83136,
+              "edge_pp": 4.320329,
               "fair_odds": -697,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -55,10 +55,10 @@
               "team_id": "24",
               "team_name": "Los Angeles Chargers",
               "team_abbr": "LAC",
-              "odds": 501,
+              "odds": 470,
               "model_prob": 0.12544,
-              "implied_prob": 0.16002,
-              "edge_pp": -3.458099,
+              "implied_prob": 0.16864,
+              "edge_pp": -4.320329,
               "fair_odds": 697,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -81,7 +81,7 @@
                     "position": "RB",
                     "status": "Doubtful",
                     "detail": "Knee - MCL",
-                    "since": "2026-12-15T12:03Z"
+                    "since": "2026-12-16T01:20Z"
                   }
                 ]
               },
@@ -93,12 +93,23 @@
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "SoFi Stadium",
+              "city": "Inglewood",
+              "state": "CA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 67.9,
+              "wind_mph": 6.7,
+              "gust_mph": 6.9,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -119,7 +130,7 @@
             "abbr": "PHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
             "elo": 1327.9,
-            "moneyline": 470
+            "moneyline": 479
           },
           "away": {
             "id": "26",
@@ -127,7 +138,7 @@
             "abbr": "SEA",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
             "elo": 1648.0,
-            "moneyline": -640
+            "moneyline": -660
           },
           "legs": [
             {
@@ -135,10 +146,10 @@
               "team_id": "26",
               "team_name": "Seattle Seahawks",
               "team_abbr": "SEA",
-              "odds": -640,
+              "odds": -660,
               "model_prob": 0.83769,
-              "implied_prob": 0.83136,
-              "edge_pp": 0.633002,
+              "implied_prob": 0.83411,
+              "edge_pp": 0.357643,
               "fair_odds": -516,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -152,10 +163,10 @@
               "team_id": "21",
               "team_name": "Philadelphia Eagles",
               "team_abbr": "PHI",
-              "odds": 470,
+              "odds": 479,
               "model_prob": 0.16231,
-              "implied_prob": 0.16864,
-              "edge_pp": -0.633002,
+              "implied_prob": 0.16589,
+              "edge_pp": -0.357643,
               "fair_odds": 516,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -168,19 +179,11 @@
           "context": {
             "injuries": {
               "home": {
-                "count": 1,
-                "long_term": 0,
+                "count": 0,
+                "long_term": 2,
                 "qb_out": 0,
                 "qbs": [],
-                "players": [
-                  {
-                    "player": "Dallas Goedert",
-                    "position": "TE",
-                    "status": "Doubtful",
-                    "detail": "Shoulder",
-                    "since": "2026-12-15T12:03Z"
-                  }
-                ]
+                "players": []
               },
               "away": {
                 "count": 1,
@@ -191,19 +194,30 @@
                   {
                     "player": "Ty Okada",
                     "position": "S",
-                    "status": "Doubtful",
+                    "status": "Out",
                     "detail": "Knee",
-                    "since": "2026-12-14T21:03Z"
+                    "since": "2026-12-15T19:44Z"
                   }
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Lincoln Financial Field",
+              "city": "Philadelphia",
+              "state": "PA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 40.0,
+              "wind_mph": 4.3,
+              "gust_mph": 7.4,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -215,8 +229,8 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": -2.5,
-          "spread_details": "BUF -2.5",
+          "spread": -3.0,
+          "spread_details": "BUF -3",
           "total": 56.5,
           "home": {
             "id": "2",
@@ -224,7 +238,7 @@
             "abbr": "BUF",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
             "elo": 1715.1,
-            "moneyline": -148
+            "moneyline": -158
           },
           "away": {
             "id": "3",
@@ -232,7 +246,7 @@
             "abbr": "CHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
             "elo": 1698.8,
-            "moneyline": 125
+            "moneyline": 134
           },
           "legs": [
             {
@@ -240,10 +254,10 @@
               "team_id": "3",
               "team_name": "Chicago Bears",
               "team_abbr": "CHI",
-              "odds": 125,
+              "odds": 134,
               "model_prob": 0.42675,
-              "implied_prob": 0.42685,
-              "edge_pp": -0.010184,
+              "implied_prob": 0.41101,
+              "edge_pp": 1.573714,
               "fair_odds": 134,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -257,10 +271,10 @@
               "team_id": "2",
               "team_name": "Buffalo Bills",
               "team_abbr": "BUF",
-              "odds": -148,
+              "odds": -158,
               "model_prob": 0.57325,
-              "implied_prob": 0.57315,
-              "edge_pp": 0.010184,
+              "implied_prob": 0.58899,
+              "edge_pp": -1.573714,
               "fair_odds": -134,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -273,46 +287,24 @@
           "context": {
             "injuries": {
               "home": {
-                "count": 1,
-                "long_term": 1,
-                "qb_out": 0,
-                "qbs": [],
-                "players": [
-                  {
-                    "player": "Dee Alford",
-                    "position": "CB",
-                    "status": "Out",
-                    "detail": "Forearm",
-                    "since": "2026-12-14T15:46Z"
-                  }
-                ]
-              },
-              "away": {
-                "count": 4,
+                "count": 0,
                 "long_term": 2,
                 "qb_out": 0,
                 "qbs": [],
+                "players": []
+              },
+              "away": {
+                "count": 2,
+                "long_term": 4,
+                "qb_out": 0,
+                "qbs": [],
                 "players": [
-                  {
-                    "player": "Stephen Carlson",
-                    "position": "TE",
-                    "status": "Out",
-                    "detail": "Knee - ACL",
-                    "since": "2026-12-14T20:03Z"
-                  },
                   {
                     "player": "Colston Loveland",
                     "position": "TE",
                     "status": "Out",
                     "detail": "Knee - MCL",
-                    "since": "2026-12-14T16:29Z"
-                  },
-                  {
-                    "player": "Devin Bush",
-                    "position": "LB",
-                    "status": "Out",
-                    "detail": "Knee - ACL",
-                    "since": "2026-12-14T16:27Z"
+                    "since": "2026-12-15T19:44Z"
                   },
                   {
                     "player": "Cam Lewis",
@@ -324,13 +316,30 @@
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
-            "flags": []
+            "venue": {
+              "venue": "Highmark Stadium",
+              "city": "Orchard Park",
+              "state": "NY",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 28.5,
+              "wind_mph": 8.9,
+              "gust_mph": 19.9,
+              "precip_pct": 9,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "low",
+                "text": "Breezy: 9 mph, gusting 20"
+              }
+            ]
           }
         },
         {
@@ -343,14 +352,14 @@
           "provider": "DraftKings",
           "spread": -13.5,
           "spread_details": "GB -13.5",
-          "total": 43.5,
+          "total": 42.5,
           "home": {
             "id": "9",
             "name": "Green Bay Packers",
             "abbr": "GB",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
             "elo": 1536.9,
-            "moneyline": -980
+            "moneyline": -930
           },
           "away": {
             "id": "15",
@@ -358,7 +367,7 @@
             "abbr": "MIA",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
             "elo": 1273.9,
-            "moneyline": 650
+            "moneyline": 620
           },
           "legs": [
             {
@@ -366,10 +375,10 @@
               "team_id": "15",
               "team_name": "Miami Dolphins",
               "team_abbr": "MIA",
-              "odds": 650,
+              "odds": 620,
               "model_prob": 0.15247,
-              "implied_prob": 0.12811,
-              "edge_pp": 2.43515,
+              "implied_prob": 0.13332,
+              "edge_pp": 1.91493,
               "fair_odds": 556,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -383,10 +392,10 @@
               "team_id": "9",
               "team_name": "Green Bay Packers",
               "team_abbr": "GB",
-              "odds": -980,
+              "odds": -930,
               "model_prob": 0.84753,
-              "implied_prob": 0.87189,
-              "edge_pp": -2.43515,
+              "implied_prob": 0.86668,
+              "edge_pp": -1.91493,
               "fair_odds": -556,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -405,6 +414,13 @@
                 "qbs": [],
                 "players": [
                   {
+                    "player": "Brandon Cisse",
+                    "position": "CB",
+                    "status": "Out",
+                    "detail": "Ankle",
+                    "since": "2026-12-15T19:55Z"
+                  },
+                  {
                     "player": "Tucker Kraft",
                     "position": "TE",
                     "status": "Out",
@@ -417,13 +433,6 @@
                     "status": "Doubtful",
                     "detail": "Knee",
                     "since": "2026-12-15T00:10Z"
-                  },
-                  {
-                    "player": "Brandon Cisse",
-                    "position": "CB",
-                    "status": "Doubtful",
-                    "detail": "Ankle",
-                    "since": "2026-12-14T19:51Z"
                   }
                 ]
               },
@@ -443,13 +452,30 @@
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
-            "flags": []
+            "venue": {
+              "venue": "Lambeau Field",
+              "city": "Green Bay",
+              "state": "WI",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 42.7,
+              "wind_mph": 18.6,
+              "gust_mph": 12.8,
+              "precip_pct": 17,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "low",
+                "text": "Breezy: 19 mph, gusting 13"
+              }
+            ]
           }
         },
         {
@@ -460,16 +486,16 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": 1.5,
-          "spread_details": "IND -1.5",
-          "total": 48.5,
+          "spread": -1.5,
+          "spread_details": "TEN -1.5",
+          "total": 47.5,
           "home": {
             "id": "10",
             "name": "Tennessee Titans",
             "abbr": "TEN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
             "elo": 1321.6,
-            "moneyline": -111
+            "moneyline": -113
           },
           "away": {
             "id": "11",
@@ -477,7 +503,7 @@
             "abbr": "IND",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
             "elo": 1388.5,
-            "moneyline": -106
+            "moneyline": -104
           },
           "legs": [
             {
@@ -485,10 +511,10 @@
               "team_id": "11",
               "team_name": "Indianapolis Colts",
               "team_abbr": "IND",
-              "odds": -106,
+              "odds": -104,
               "model_prob": 0.54581,
-              "implied_prob": 0.49447,
-              "edge_pp": 5.133901,
+              "implied_prob": 0.49005,
+              "edge_pp": 5.576682,
               "fair_odds": -120,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -502,10 +528,10 @@
               "team_id": "10",
               "team_name": "Tennessee Titans",
               "team_abbr": "TEN",
-              "odds": -111,
+              "odds": -113,
               "model_prob": 0.45419,
-              "implied_prob": 0.50553,
-              "edge_pp": -5.133901,
+              "implied_prob": 0.50995,
+              "edge_pp": -5.576682,
               "fair_odds": 120,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -540,12 +566,23 @@
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Nissan Stadium",
+              "city": "Nashville",
+              "state": "TN",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 50.9,
+              "wind_mph": 6.8,
+              "gust_mph": 13.6,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -557,16 +594,16 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": -2.5,
-          "spread_details": "NYG -2.5",
-          "total": 39.5,
+          "spread": -3.0,
+          "spread_details": "NYG -3",
+          "total": 41.5,
           "home": {
             "id": "19",
             "name": "New York Giants",
             "abbr": "NYG",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
             "elo": 1488.6,
-            "moneyline": -143
+            "moneyline": -151
           },
           "away": {
             "id": "5",
@@ -574,7 +611,7 @@
             "abbr": "CLE",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
             "elo": 1518.8,
-            "moneyline": 121
+            "moneyline": 127
           },
           "legs": [
             {
@@ -582,10 +619,10 @@
               "team_id": "5",
               "team_name": "Cleveland Browns",
               "team_abbr": "CLE",
-              "odds": 121,
+              "odds": 127,
               "model_prob": 0.49298,
-              "implied_prob": 0.43468,
-              "edge_pp": 5.829458,
+              "implied_prob": 0.42272,
+              "edge_pp": 7.025348,
               "fair_odds": 103,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -599,10 +636,10 @@
               "team_id": "19",
               "team_name": "New York Giants",
               "team_abbr": "NYG",
-              "odds": -143,
+              "odds": -151,
               "model_prob": 0.50702,
-              "implied_prob": 0.56532,
-              "edge_pp": -5.829458,
+              "implied_prob": 0.57728,
+              "edge_pp": -7.025348,
               "fair_odds": -103,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -629,12 +666,23 @@
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "MetLife Stadium",
+              "city": "East Rutherford",
+              "state": "NJ",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 42.7,
+              "wind_mph": 6.5,
+              "gust_mph": 11.4,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -655,7 +703,7 @@
             "abbr": "PIT",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
             "elo": 1557.1,
-            "moneyline": -144
+            "moneyline": -137
           },
           "away": {
             "id": "33",
@@ -663,7 +711,7 @@
             "abbr": "BAL",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
             "elo": 1418.9,
-            "moneyline": 122
+            "moneyline": 116
           },
           "legs": [
             {
@@ -671,10 +719,10 @@
               "team_id": "33",
               "team_name": "Baltimore Ravens",
               "team_abbr": "BAL",
-              "odds": 122,
+              "odds": 116,
               "model_prob": 0.26946,
-              "implied_prob": 0.43287,
-              "edge_pp": -16.341016,
+              "implied_prob": 0.44472,
+              "edge_pp": -17.52601,
               "fair_odds": 271,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -688,10 +736,10 @@
               "team_id": "23",
               "team_name": "Pittsburgh Steelers",
               "team_abbr": "PIT",
-              "odds": -144,
+              "odds": -137,
               "model_prob": 0.73054,
-              "implied_prob": 0.56713,
-              "edge_pp": 16.341016,
+              "implied_prob": 0.55528,
+              "edge_pp": 17.52601,
               "fair_odds": -271,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -726,13 +774,30 @@
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
-            "flags": []
+            "venue": {
+              "venue": "Acrisure Stadium",
+              "city": "Pittsburgh",
+              "state": "PA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 40.8,
+              "wind_mph": 10.6,
+              "gust_mph": 29.3,
+              "precip_pct": 8,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "high",
+                "text": "Wind 11 mph, gusting 29 \u2014 kicking and the deep ball suffer"
+              }
+            ]
           }
         },
         {
@@ -752,7 +817,7 @@
             "abbr": "TB",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
             "elo": 1467.4,
-            "moneyline": -295
+            "moneyline": -305
           },
           "away": {
             "id": "18",
@@ -760,7 +825,7 @@
             "abbr": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
             "elo": 1348.8,
-            "moneyline": 241
+            "moneyline": 248
           },
           "legs": [
             {
@@ -768,10 +833,10 @@
               "team_id": "18",
               "team_name": "New Orleans Saints",
               "team_abbr": "NO",
-              "odds": 241,
+              "odds": 248,
               "model_prob": 0.29241,
-              "implied_prob": 0.28195,
-              "edge_pp": 1.045971,
+              "implied_prob": 0.27619,
+              "edge_pp": 1.622466,
               "fair_odds": 242,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -787,10 +852,10 @@
               "team_id": "27",
               "team_name": "Tampa Bay Buccaneers",
               "team_abbr": "TB",
-              "odds": -295,
+              "odds": -305,
               "model_prob": 0.70759,
-              "implied_prob": 0.71805,
-              "edge_pp": -1.045971,
+              "implied_prob": 0.72381,
+              "edge_pp": -1.622466,
               "fair_odds": -242,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -836,12 +901,23 @@
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Raymond James Stadium",
+              "city": "Tampa",
+              "state": "FL",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 57.2,
+              "wind_mph": 8.3,
+              "gust_mph": 8.1,
+              "precip_pct": 1,
+              "snow_in": 0.0
+            },
             "flags": [
               {
                 "kind": "qb_out",
@@ -869,7 +945,7 @@
             "abbr": "WSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
             "elo": 1459.3,
-            "moneyline": -249
+            "moneyline": -237
           },
           "away": {
             "id": "1",
@@ -877,7 +953,7 @@
             "abbr": "ATL",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
             "elo": 1375.9,
-            "moneyline": 206
+            "moneyline": 196
           },
           "legs": [
             {
@@ -885,10 +961,10 @@
               "team_id": "1",
               "team_name": "Atlanta Falcons",
               "team_abbr": "ATL",
-              "odds": 206,
+              "odds": 196,
               "model_prob": 0.33582,
-              "implied_prob": 0.31415,
-              "edge_pp": 2.167348,
+              "implied_prob": 0.3245,
+              "edge_pp": 1.132161,
               "fair_odds": 198,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -902,10 +978,10 @@
               "team_id": "28",
               "team_name": "Washington Commanders",
               "team_abbr": "WSH",
-              "odds": -249,
+              "odds": -237,
               "model_prob": 0.66418,
-              "implied_prob": 0.68585,
-              "edge_pp": -2.167348,
+              "implied_prob": 0.6755,
+              "edge_pp": -1.132161,
               "fair_odds": -198,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -934,18 +1010,29 @@
               },
               "away": {
                 "count": 0,
-                "long_term": 2,
+                "long_term": 1,
                 "qb_out": 0,
                 "qbs": [],
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Northwest Stadium",
+              "city": "Landover",
+              "state": "MD",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 45.8,
+              "wind_mph": 4.7,
+              "gust_mph": 9.4,
+              "precip_pct": 1,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -966,7 +1053,7 @@
             "abbr": "CAR",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
             "elo": 1507.1,
-            "moneyline": 170
+            "moneyline": 164
           },
           "away": {
             "id": "4",
@@ -974,7 +1061,7 @@
             "abbr": "CIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
             "elo": 1610.4,
-            "moneyline": -203
+            "moneyline": -196
           },
           "legs": [
             {
@@ -982,10 +1069,10 @@
               "team_id": "4",
               "team_name": "Cincinnati Bengals",
               "team_abbr": "CIN",
-              "odds": -203,
+              "odds": -196,
               "model_prob": 0.59691,
-              "implied_prob": 0.64399,
-              "edge_pp": -4.708021,
+              "implied_prob": 0.63611,
+              "edge_pp": -3.920337,
               "fair_odds": -148,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -999,10 +1086,10 @@
               "team_id": "29",
               "team_name": "Carolina Panthers",
               "team_abbr": "CAR",
-              "odds": 170,
+              "odds": 164,
               "model_prob": 0.40309,
-              "implied_prob": 0.35601,
-              "edge_pp": 4.708021,
+              "implied_prob": 0.36389,
+              "edge_pp": 3.920337,
               "fair_odds": 148,
               "sample": 20.0,
               "team_sample": 21.0,
@@ -1025,7 +1112,7 @@
                     "position": "LB",
                     "status": "Out",
                     "detail": "Groin",
-                    "since": "2026-12-14T20:46Z"
+                    "since": "2026-12-15T15:42Z"
                   },
                   {
                     "player": "Ikem Ekwonu",
@@ -1044,12 +1131,23 @@
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Bank of America Stadium",
+              "city": "Charlotte",
+              "state": "NC",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 50.2,
+              "wind_mph": 3.1,
+              "gust_mph": 7.2,
+              "precip_pct": 1,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -1061,16 +1159,16 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": -1.5,
-          "spread_details": "HOU -1.5",
-          "total": 45.5,
+          "spread": -3.5,
+          "spread_details": "HOU -3.5",
+          "total": 42.5,
           "home": {
             "id": "34",
             "name": "Houston Texans",
             "abbr": "HOU",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
             "elo": 1492.7,
-            "moneyline": -117
+            "moneyline": -181
           },
           "away": {
             "id": "30",
@@ -1078,7 +1176,7 @@
             "abbr": "JAX",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
             "elo": 1633.8,
-            "moneyline": -101
+            "moneyline": 152
           },
           "legs": [
             {
@@ -1086,10 +1184,10 @@
               "team_id": "30",
               "team_name": "Jacksonville Jaguars",
               "team_abbr": "JAX",
-              "odds": -101,
+              "odds": 152,
               "model_prob": 0.6482,
-              "implied_prob": 0.48239,
-              "edge_pp": 16.580597,
+              "implied_prob": 0.38121,
+              "edge_pp": 26.698464,
               "fair_odds": -184,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1103,10 +1201,10 @@
               "team_id": "34",
               "team_name": "Houston Texans",
               "team_abbr": "HOU",
-              "odds": -117,
+              "odds": -181,
               "model_prob": 0.3518,
-              "implied_prob": 0.51761,
-              "edge_pp": -16.580597,
+              "implied_prob": 0.61879,
+              "edge_pp": -26.698464,
               "fair_odds": 184,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1119,25 +1217,38 @@
           "context": {
             "injuries": {
               "home": {
-                "count": 0,
-                "long_term": 1,
+                "count": 1,
+                "long_term": 0,
                 "qb_out": 0,
                 "qbs": [],
-                "players": []
+                "players": [
+                  {
+                    "player": "Blake Fisher",
+                    "position": "OT",
+                    "status": "Out",
+                    "detail": "Hamstring",
+                    "since": "2026-12-16T01:54Z"
+                  }
+                ]
               },
               "away": {
                 "count": 0,
-                "long_term": 1,
+                "long_term": 0,
                 "qb_out": 0,
                 "qbs": [],
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Reliant Stadium",
+              "city": "Houston",
+              "state": "TX",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1150,8 +1261,8 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": 3.5,
-          "spread_details": "NYJ -3.5",
+          "spread": 4.5,
+          "spread_details": "NYJ -4.5",
           "total": 43.5,
           "home": {
             "id": "22",
@@ -1159,7 +1270,7 @@
             "abbr": "ARI",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
             "elo": 1336.4,
-            "moneyline": 158
+            "moneyline": 188
           },
           "away": {
             "id": "20",
@@ -1167,7 +1278,7 @@
             "abbr": "NYJ",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
             "elo": 1372.2,
-            "moneyline": -188
+            "moneyline": -226
           },
           "legs": [
             {
@@ -1175,10 +1286,10 @@
               "team_id": "20",
               "team_name": "New York Jets",
               "team_abbr": "NYJ",
-              "odds": -188,
+              "odds": -226,
               "model_prob": 0.50104,
-              "implied_prob": 0.62744,
-              "edge_pp": -12.640188,
+              "implied_prob": 0.66628,
+              "edge_pp": -16.524148,
               "fair_odds": -100,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1192,10 +1303,10 @@
               "team_id": "22",
               "team_name": "Arizona Cardinals",
               "team_abbr": "ARI",
-              "odds": 158,
+              "odds": 188,
               "model_prob": 0.49896,
-              "implied_prob": 0.37256,
-              "edge_pp": 12.640188,
+              "implied_prob": 0.33372,
+              "edge_pp": 16.524148,
               "fair_odds": 100,
               "sample": 20.0,
               "team_sample": 21.0,
@@ -1216,17 +1327,22 @@
               },
               "away": {
                 "count": 0,
-                "long_term": 1,
+                "long_term": 2,
                 "qb_out": 0,
                 "qbs": [],
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "State Farm Stadium",
+              "city": "Glendale",
+              "state": "AZ",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1241,14 +1357,14 @@
           "provider": "DraftKings",
           "spread": 6.5,
           "spread_details": "DEN -6.5",
-          "total": 45.5,
+          "total": 44.5,
           "home": {
             "id": "13",
             "name": "Las Vegas Raiders",
             "abbr": "LV",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
             "elo": 1354.1,
-            "moneyline": 249
+            "moneyline": 230
           },
           "away": {
             "id": "7",
@@ -1256,7 +1372,7 @@
             "abbr": "DEN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
             "elo": 1616.2,
-            "moneyline": -306
+            "moneyline": -281
           },
           "legs": [
             {
@@ -1264,10 +1380,10 @@
               "team_id": "7",
               "team_name": "Denver Broncos",
               "team_abbr": "DEN",
-              "odds": -306,
+              "odds": -281,
               "model_prob": 0.78699,
-              "implied_prob": 0.72455,
-              "edge_pp": 6.244357,
+              "implied_prob": 0.70878,
+              "edge_pp": 7.820899,
               "fair_odds": -369,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1281,10 +1397,10 @@
               "team_id": "13",
               "team_name": "Las Vegas Raiders",
               "team_abbr": "LV",
-              "odds": 249,
+              "odds": 230,
               "model_prob": 0.21301,
-              "implied_prob": 0.27545,
-              "edge_pp": -6.244357,
+              "implied_prob": 0.29122,
+              "edge_pp": -7.820899,
               "fair_odds": 369,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1311,11 +1427,16 @@
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Allegiant Stadium",
+              "city": "Las Vegas",
+              "state": "NV",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1337,7 +1458,7 @@
             "abbr": "LAR",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
             "elo": 1590.2,
-            "moneyline": -215
+            "moneyline": -199
           },
           "away": {
             "id": "6",
@@ -1345,7 +1466,7 @@
             "abbr": "DAL",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
             "elo": 1441.7,
-            "moneyline": 179
+            "moneyline": 167
           },
           "legs": [
             {
@@ -1353,10 +1474,10 @@
               "team_id": "6",
               "team_name": "Dallas Cowboys",
               "team_abbr": "DAL",
-              "odds": 179,
+              "odds": 167,
               "model_prob": 0.258,
-              "implied_prob": 0.34432,
-              "edge_pp": -8.631616,
+              "implied_prob": 0.3601,
+              "edge_pp": -10.209521,
               "fair_odds": 288,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1370,10 +1491,10 @@
               "team_id": "14",
               "team_name": "Los Angeles Rams",
               "team_abbr": "LAR",
-              "odds": -215,
+              "odds": -199,
               "model_prob": 0.742,
-              "implied_prob": 0.65568,
-              "edge_pp": 8.631616,
+              "implied_prob": 0.6399,
+              "edge_pp": 10.209521,
               "fair_odds": -288,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1415,12 +1536,23 @@
                 "players": []
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "SoFi Stadium",
+              "city": "Inglewood",
+              "state": "CA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 70.5,
+              "wind_mph": 5.2,
+              "gust_mph": 4.3,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -1432,8 +1564,8 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": -3.5,
-          "spread_details": "MIN -3.5",
+          "spread": -4.5,
+          "spread_details": "MIN -4.5",
           "total": 45.5,
           "home": {
             "id": "16",
@@ -1441,7 +1573,7 @@
             "abbr": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
             "elo": 1624.9,
-            "moneyline": -199
+            "moneyline": -215
           },
           "away": {
             "id": "8",
@@ -1449,7 +1581,7 @@
             "abbr": "DET",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
             "elo": 1638.2,
-            "moneyline": 166
+            "moneyline": 179
           },
           "legs": [
             {
@@ -1457,10 +1589,10 @@
               "team_id": "8",
               "team_name": "Detroit Lions",
               "team_abbr": "DET",
-              "odds": 166,
+              "odds": 179,
               "model_prob": 0.46883,
-              "implied_prob": 0.36096,
-              "edge_pp": 10.786933,
+              "implied_prob": 0.34432,
+              "edge_pp": 12.451348,
               "fair_odds": 113,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1474,10 +1606,10 @@
               "team_id": "16",
               "team_name": "Minnesota Vikings",
               "team_abbr": "MIN",
-              "odds": -199,
+              "odds": -215,
               "model_prob": 0.53117,
-              "implied_prob": 0.63904,
-              "edge_pp": -10.786933,
+              "implied_prob": 0.65568,
+              "edge_pp": -12.451348,
               "fair_odds": -113,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1490,33 +1622,25 @@
           "context": {
             "injuries": {
               "home": {
-                "count": 2,
-                "long_term": 1,
+                "count": 0,
+                "long_term": 3,
                 "qb_out": 0,
                 "qbs": [],
-                "players": [
-                  {
-                    "player": "Andrew Van Ginkel",
-                    "position": "LB",
-                    "status": "Out",
-                    "detail": "Shoulder",
-                    "since": "2026-12-14T16:42Z"
-                  },
-                  {
-                    "player": "Gavin Bartholomew",
-                    "position": "TE",
-                    "status": "Out",
-                    "detail": "Knee - MCL",
-                    "since": "2026-12-11T20:53Z"
-                  }
-                ]
+                "players": []
               },
               "away": {
-                "count": 2,
+                "count": 3,
                 "long_term": 2,
                 "qb_out": 0,
                 "qbs": [],
                 "players": [
+                  {
+                    "player": "Devin Cochran",
+                    "position": "OT",
+                    "status": "Out",
+                    "detail": "Undisclosed",
+                    "since": "2026-12-15T20:13Z"
+                  },
                   {
                     "player": "Blake Miller",
                     "position": "OT",
@@ -1534,11 +1658,16 @@
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "U.S. Bank Stadium",
+              "city": "Minneapolis",
+              "state": "MN",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1560,7 +1689,7 @@
             "abbr": "KC",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
             "elo": 1588.6,
-            "moneyline": -610
+            "moneyline": -600
           },
           "away": {
             "id": "17",
@@ -1568,7 +1697,7 @@
             "abbr": "NE",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
             "elo": 1548.5,
-            "moneyline": 449
+            "moneyline": 447
           },
           "legs": [
             {
@@ -1576,10 +1705,10 @@
               "team_id": "17",
               "team_name": "New England Patriots",
               "team_abbr": "NE",
-              "odds": 449,
+              "odds": 447,
               "model_prob": 0.39351,
-              "implied_prob": 0.17492,
-              "edge_pp": 21.858764,
+              "implied_prob": 0.17579,
+              "edge_pp": 21.772082,
               "fair_odds": 154,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1595,10 +1724,10 @@
               "team_id": "12",
               "team_name": "Kansas City Chiefs",
               "team_abbr": "KC",
-              "odds": -610,
+              "odds": -600,
               "model_prob": 0.60649,
-              "implied_prob": 0.82508,
-              "edge_pp": -21.858764,
+              "implied_prob": 0.82421,
+              "edge_pp": -21.772082,
               "fair_odds": -154,
               "sample": 20.0,
               "team_sample": 20.0,
@@ -1614,14 +1743,14 @@
             "injuries": {
               "home": {
                 "count": 0,
-                "long_term": 2,
+                "long_term": 1,
                 "qb_out": 0,
                 "qbs": [],
                 "players": []
               },
               "away": {
-                "count": 2,
-                "long_term": 0,
+                "count": 3,
+                "long_term": 2,
                 "qb_out": 1,
                 "qbs": [
                   "Drake Maye (Lower Leg)"
@@ -1635,6 +1764,13 @@
                     "since": "2026-12-14T14:23Z"
                   },
                   {
+                    "player": "Harold Landry III",
+                    "position": "LB",
+                    "status": "Out",
+                    "detail": "Knee",
+                    "since": "2026-12-15T19:10Z"
+                  },
+                  {
                     "player": "Caleb Lomu",
                     "position": "OT",
                     "status": "Doubtful",
@@ -1644,18 +1780,34 @@
                 ]
               },
               "source": "espn",
-              "teams_covered": 29,
+              "teams_covered": 28,
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Arrowhead Stadium",
+              "city": "Kansas City",
+              "state": "MO",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 55.5,
+              "wind_mph": 19.2,
+              "gust_mph": 45.9,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": [
               {
                 "kind": "qb_out",
                 "severity": "high",
                 "side": "away",
                 "text": "NE quarterback out: Drake Maye (Lower Leg). The ratings are built from final scores and do not know this; the price does."
+              },
+              {
+                "kind": "wind",
+                "severity": "high",
+                "text": "Wind 19 mph, gusting 46 \u2014 kicking and the deep ball suffer"
               }
             ]
           }
@@ -1664,34 +1816,6 @@
       "teasers": {
         "points": 6.0,
         "legs": [
-          {
-            "event_id": "401873126",
-            "matchup": "CHI @ BUF",
-            "kickoff": "2026-12-20T01:20Z",
-            "team_abbr": "CHI",
-            "team_name": "Chicago Bears",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-            "spread": 2.5,
-            "source": "DraftKings",
-            "teased": 8.5,
-            "band": "dog +1.5..+2.5",
-            "prob": 0.7409,
-            "push_risk": false
-          },
-          {
-            "event_id": "401873130",
-            "matchup": "CLE @ NYG",
-            "kickoff": "2026-12-20T18:00Z",
-            "team_abbr": "CLE",
-            "team_name": "Cleveland Browns",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-            "spread": 2.5,
-            "source": "DraftKings",
-            "teased": 8.5,
-            "band": "dog +1.5..+2.5",
-            "prob": 0.7409,
-            "push_risk": false
-          },
           {
             "event_id": "401873128",
             "matchup": "BAL @ PIT",
@@ -1740,9 +1864,9 @@
         "provider": "DraftKings",
         "provider_is_mine": false,
         "captured_at": null,
-        "max_price_best": -121,
+        "max_price_best": -120,
         "max_price_worst": -119,
-        "max_price_best_se": -114,
+        "max_price_best_se": -113,
         "at_my_books": [
           {
             "book": "BetMGM",
@@ -1753,13 +1877,13 @@
           {
             "book": "FanDuel",
             "playable": false,
-            "reason": "FanDuel quotes -134 on 2 legs, needs -114 \u2014 refused",
+            "reason": "FanDuel quotes -134 on 2 legs, needs -113 \u2014 refused",
             "quoted": -134
           }
         ],
         "playable": false,
-        "max_price_3": 146,
-        "max_price_3_se": 157,
+        "max_price_3": 148,
+        "max_price_3_se": 159,
         "at_my_books_3": [
           {
             "book": "BetMGM",
@@ -1770,7 +1894,7 @@
           {
             "book": "FanDuel",
             "playable": true,
-            "reason": "FanDuel 3-leg price unverified \u2014 need +157 or better",
+            "reason": "FanDuel 3-leg price unverified \u2014 need +159 or better",
             "quoted": null
           }
         ],
@@ -1784,9 +1908,9 @@
               "team_abbr": "SF",
               "team_name": "San Francisco 49ers",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-              "spread": -11.5,
+              "spread": -10.5,
               "source": "DraftKings",
-              "teased": -1.5,
+              "teased": -0.5,
               "band": "fav -12.5..-8.5",
               "prob": 0.7918,
               "push_risk": false
@@ -1802,34 +1926,6 @@
               "source": "DraftKings",
               "teased": -1.5,
               "band": "fav -12.5..-8.5",
-              "prob": 0.7918,
-              "push_risk": false
-            },
-            {
-              "event_id": "401873126",
-              "matchup": "CHI @ BUF",
-              "kickoff": "2026-12-20T01:20Z",
-              "team_abbr": "CHI",
-              "team_name": "Chicago Bears",
-              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-              "spread": 2.5,
-              "source": "DraftKings",
-              "teased": 12.5,
-              "band": "dog +1.5..+3.5",
-              "prob": 0.7918,
-              "push_risk": false
-            },
-            {
-              "event_id": "401873130",
-              "matchup": "CLE @ NYG",
-              "kickoff": "2026-12-20T18:00Z",
-              "team_abbr": "CLE",
-              "team_name": "Cleveland Browns",
-              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-              "spread": 2.5,
-              "source": "DraftKings",
-              "teased": 12.5,
-              "band": "dog +1.5..+3.5",
               "prob": 0.7918,
               "push_risk": false
             },
@@ -1862,12 +1958,12 @@
               "push_risk": false
             },
             {
-              "event_id": "401873135",
-              "matchup": "NYJ @ ARI",
-              "kickoff": "2026-12-20T21:05Z",
-              "team_abbr": "ARI",
-              "team_name": "Arizona Cardinals",
-              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+              "event_id": "401873132",
+              "matchup": "JAX @ HOU",
+              "kickoff": "2026-12-20T18:00Z",
+              "team_abbr": "JAX",
+              "team_name": "Jacksonville Jaguars",
+              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
               "spread": 3.5,
               "source": "DraftKings",
               "teased": 13.5,
@@ -1890,20 +1986,6 @@
               "push_risk": false
             },
             {
-              "event_id": "401873138",
-              "matchup": "DET @ MIN",
-              "kickoff": "2026-12-21T01:20Z",
-              "team_abbr": "DET",
-              "team_name": "Detroit Lions",
-              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-              "spread": 3.5,
-              "source": "DraftKings",
-              "teased": 13.5,
-              "band": "dog +1.5..+3.5",
-              "prob": 0.7918,
-              "push_risk": false
-            },
-            {
               "event_id": "401873139",
               "matchup": "NE @ KC",
               "kickoff": "2026-12-22T01:15Z",
@@ -1916,6 +1998,34 @@
               "band": "fav -12.5..-8.5",
               "prob": 0.7918,
               "push_risk": false
+            },
+            {
+              "event_id": "401873126",
+              "matchup": "CHI @ BUF",
+              "kickoff": "2026-12-20T01:20Z",
+              "team_abbr": "CHI",
+              "team_name": "Chicago Bears",
+              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+              "spread": 3.0,
+              "source": "DraftKings",
+              "teased": 13.0,
+              "band": "dog +1.5..+3.5",
+              "prob": 0.7719,
+              "push_risk": true
+            },
+            {
+              "event_id": "401873130",
+              "matchup": "CLE @ NYG",
+              "kickoff": "2026-12-20T18:00Z",
+              "team_abbr": "CLE",
+              "team_name": "Cleveland Browns",
+              "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+              "spread": 3.0,
+              "source": "DraftKings",
+              "teased": 13.0,
+              "band": "dog +1.5..+3.5",
+              "prob": 0.7719,
+              "push_risk": true
             }
           ],
           "per_leg_rate": 0.7918,
@@ -1924,7 +2034,7 @@
           "provider_is_mine": false,
           "captured_at": null,
           "max_price_best": -168,
-          "max_price_worst": -168,
+          "max_price_worst": -147,
           "max_price_best_se": -160,
           "at_my_books": [
             {
@@ -2288,206 +2398,6 @@
       "league": "NCAAF",
       "games": [
         {
-          "event_id": "401874403",
-          "name": "Kennesaw State Owls at Tulsa Golden Hurricane",
-          "short_name": "KENN VS TLSA",
-          "kickoff": "2026-12-15T22:30Z",
-          "status": "Scheduled",
-          "neutral": true,
-          "provider": "DraftKings",
-          "spread": -3.5,
-          "spread_details": "TLSA -3.5",
-          "total": 53.5,
-          "home": {
-            "id": "202",
-            "name": "Tulsa Golden Hurricane",
-            "abbr": "TLSA",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
-            "elo": 1488.4,
-            "moneyline": -192
-          },
-          "away": {
-            "id": "338",
-            "name": "Kennesaw State Owls",
-            "abbr": "KENN",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
-            "elo": 1578.6,
-            "moneyline": 160
-          },
-          "legs": [
-            {
-              "side": "away",
-              "team_id": "338",
-              "team_name": "Kennesaw State Owls",
-              "team_abbr": "KENN",
-              "odds": 160,
-              "model_prob": 0.62705,
-              "implied_prob": 0.36906,
-              "edge_pp": 25.799509,
-              "fair_odds": -168,
-              "sample": 8.0,
-              "team_sample": 8.0,
-              "opp_sample": 8.0,
-              "team_games": 4,
-              "opp_games": 4,
-              "prior_credit": 4.0
-            },
-            {
-              "side": "home",
-              "team_id": "202",
-              "team_name": "Tulsa Golden Hurricane",
-              "team_abbr": "TLSA",
-              "odds": -192,
-              "model_prob": 0.37295,
-              "implied_prob": 0.63094,
-              "edge_pp": -25.799509,
-              "fair_odds": 168,
-              "sample": 8.0,
-              "team_sample": 8.0,
-              "opp_sample": 8.0,
-              "team_games": 4,
-              "opp_games": 4,
-              "prior_credit": 4.0
-            }
-          ],
-          "context": {
-            "injuries": {
-              "home": {
-                "count": 0,
-                "long_term": 0,
-                "qb_out": 0,
-                "qbs": [],
-                "players": []
-              },
-              "away": {
-                "count": 0,
-                "long_term": 0,
-                "qb_out": 0,
-                "qbs": [],
-                "players": []
-              },
-              "source": "empty",
-              "teams_covered": 0,
-              "teams_playing": 36,
-              "error": null
-            },
-            "venue": {
-              "venue": "Cramton Bowl",
-              "city": "Montgomery",
-              "state": "AL",
-              "indoor": false
-            },
-            "weather": {
-              "temp_f": 45.5,
-              "wind_mph": 10.7,
-              "gust_mph": 20.4,
-              "precip_pct": 0,
-              "snow_in": 0.0
-            },
-            "flags": [
-              {
-                "kind": "wind",
-                "severity": "high",
-                "text": "Wind 11 mph, gusting 20 \u2014 kicking and the deep ball suffer"
-              }
-            ]
-          }
-        },
-        {
-          "event_id": "401874404",
-          "name": "Buffalo Bulls at North Texas Mean Green",
-          "short_name": "BUFF VS UNT",
-          "kickoff": "2026-12-16T02:00Z",
-          "status": "Scheduled",
-          "neutral": true,
-          "provider": "DraftKings",
-          "spread": -12.5,
-          "spread_details": "UNT -12.5",
-          "total": 57.5,
-          "home": {
-            "id": "249",
-            "name": "North Texas Mean Green",
-            "abbr": "UNT",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-            "elo": 1534.1,
-            "moneyline": -440
-          },
-          "away": {
-            "id": "2084",
-            "name": "Buffalo Bulls",
-            "abbr": "BUFF",
-            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
-            "elo": 1523.5,
-            "moneyline": 340
-          },
-          "legs": [
-            {
-              "side": "away",
-              "team_id": "2084",
-              "team_name": "Buffalo Bulls",
-              "team_abbr": "BUFF",
-              "odds": 340,
-              "model_prob": 0.48474,
-              "implied_prob": 0.21809,
-              "edge_pp": 26.664882,
-              "fair_odds": 106,
-              "sample": 9.0,
-              "team_sample": 9.0,
-              "opp_sample": 9.0,
-              "team_games": 5,
-              "opp_games": 5,
-              "prior_credit": 4.0
-            },
-            {
-              "side": "home",
-              "team_id": "249",
-              "team_name": "North Texas Mean Green",
-              "team_abbr": "UNT",
-              "odds": -440,
-              "model_prob": 0.51526,
-              "implied_prob": 0.78191,
-              "edge_pp": -26.664882,
-              "fair_odds": -106,
-              "sample": 9.0,
-              "team_sample": 9.0,
-              "opp_sample": 9.0,
-              "team_games": 5,
-              "opp_games": 5,
-              "prior_credit": 4.0
-            }
-          ],
-          "context": {
-            "injuries": {
-              "home": {
-                "count": 0,
-                "long_term": 0,
-                "qb_out": 0,
-                "qbs": [],
-                "players": []
-              },
-              "away": {
-                "count": 0,
-                "long_term": 0,
-                "qb_out": 0,
-                "qbs": [],
-                "players": []
-              },
-              "source": "empty",
-              "teams_covered": 0,
-              "teams_playing": 36,
-              "error": null
-            },
-            "venue": {
-              "venue": "Ford Center At The Star",
-              "city": "Frisco",
-              "state": "TX",
-              "indoor": true
-            },
-            "weather": null,
-            "flags": []
-          }
-        },
-        {
           "event_id": "401932016",
           "name": "South Alabama Jaguars at Fresno State Bulldogs",
           "short_name": "USA VS FRES",
@@ -2495,16 +2405,16 @@
           "status": "Scheduled",
           "neutral": true,
           "provider": "DraftKings",
-          "spread": -4.5,
-          "spread_details": "FRES -4.5",
+          "spread": -4.0,
+          "spread_details": "FRES -4",
           "total": 55.5,
           "home": {
             "id": "278",
             "name": "Fresno State Bulldogs",
             "abbr": "FRES",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-            "elo": 1392.0,
-            "moneyline": -192
+            "elo": 1384.3,
+            "moneyline": -175
           },
           "away": {
             "id": "6",
@@ -2512,7 +2422,7 @@
             "abbr": "USA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
             "elo": 1500.0,
-            "moneyline": 160
+            "moneyline": 145
           },
           "legs": [
             {
@@ -2520,16 +2430,16 @@
               "team_id": "6",
               "team_name": "South Alabama Jaguars",
               "team_abbr": "USA",
-              "odds": 160,
-              "model_prob": 0.65064,
-              "implied_prob": 0.36906,
-              "edge_pp": 28.15769,
-              "fair_odds": -186,
+              "odds": 145,
+              "model_prob": 0.66065,
+              "implied_prob": 0.39076,
+              "edge_pp": 26.988526,
+              "fair_odds": -195,
               "sample": 0.0,
               "team_sample": 0.0,
-              "opp_sample": 9.0,
+              "opp_sample": 8.0,
               "team_games": 0,
-              "opp_games": 5,
+              "opp_games": 4,
               "prior_credit": 0.0
             },
             {
@@ -2537,15 +2447,15 @@
               "team_id": "278",
               "team_name": "Fresno State Bulldogs",
               "team_abbr": "FRES",
-              "odds": -192,
-              "model_prob": 0.34936,
-              "implied_prob": 0.63094,
-              "edge_pp": -28.15769,
-              "fair_odds": 186,
+              "odds": -175,
+              "model_prob": 0.33935,
+              "implied_prob": 0.60924,
+              "edge_pp": -26.988526,
+              "fair_odds": 195,
               "sample": 0.0,
-              "team_sample": 9.0,
+              "team_sample": 8.0,
               "opp_sample": 0.0,
-              "team_games": 5,
+              "team_games": 4,
               "opp_games": 0,
               "prior_credit": 0.0
             }
@@ -2577,20 +2487,8 @@
               "state": "",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 79.9,
-              "wind_mph": 13.8,
-              "gust_mph": 18.8,
-              "precip_pct": 14,
-              "snow_in": 0.0
-            },
-            "flags": [
-              {
-                "kind": "wind",
-                "severity": "low",
-                "text": "Breezy: 14 mph, gusting 19"
-              }
-            ]
+            "weather": null,
+            "flags": []
           }
         },
         {
@@ -2603,13 +2501,13 @@
           "provider": "DraftKings",
           "spread": 2.5,
           "spread_details": "CONN -2.5",
-          "total": 65.5,
+          "total": 67.5,
           "home": {
             "id": "2226",
             "name": "Florida Atlantic Owls",
             "abbr": "FAU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
-            "elo": 1577.1,
+            "elo": 1571.9,
             "moneyline": 110
           },
           "away": {
@@ -2617,7 +2515,7 @@
             "name": "UConn Huskies",
             "abbr": "CONN",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
-            "elo": 1578.1,
+            "elo": 1610.5,
             "moneyline": -130
           },
           "legs": [
@@ -2627,14 +2525,14 @@
               "team_name": "UConn Huskies",
               "team_abbr": "CONN",
               "odds": -130,
-              "model_prob": 0.42287,
+              "model_prob": 0.47635,
               "implied_prob": 0.54274,
-              "edge_pp": -11.987485,
-              "fair_odds": 136,
+              "edge_pp": -6.639128,
+              "fair_odds": 110,
               "sample": 8.0,
-              "team_sample": 9.0,
+              "team_sample": 8.0,
               "opp_sample": 8.0,
-              "team_games": 5,
+              "team_games": 4,
               "opp_games": 4,
               "prior_credit": 4.0
             },
@@ -2644,15 +2542,15 @@
               "team_name": "Florida Atlantic Owls",
               "team_abbr": "FAU",
               "odds": 110,
-              "model_prob": 0.57713,
+              "model_prob": 0.52365,
               "implied_prob": 0.45726,
-              "edge_pp": 11.987485,
-              "fair_odds": -136,
+              "edge_pp": 6.639128,
+              "fair_odds": -110,
               "sample": 8.0,
               "team_sample": 8.0,
-              "opp_sample": 9.0,
+              "opp_sample": 8.0,
               "team_games": 4,
-              "opp_games": 5,
+              "opp_games": 4,
               "prior_credit": 4.0
             }
           ],
@@ -2683,20 +2581,8 @@
               "state": "FL",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 74.1,
-              "wind_mph": 14.3,
-              "gust_mph": 15.2,
-              "precip_pct": 20,
-              "snow_in": 0.0
-            },
-            "flags": [
-              {
-                "kind": "wind",
-                "severity": "low",
-                "text": "Breezy: 14 mph, gusting 15"
-              }
-            ]
+            "weather": null,
+            "flags": []
           }
         },
         {
@@ -2715,7 +2601,7 @@
             "name": "Alabama Crimson Tide",
             "abbr": "ALA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-            "elo": 1713.1,
+            "elo": 1714.6,
             "moneyline": -550
           },
           "away": {
@@ -2723,7 +2609,7 @@
             "name": "Cincinnati Bearcats",
             "abbr": "CIN",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-            "elo": 1427.2,
+            "elo": 1439.5,
             "moneyline": 410
           },
           "legs": [
@@ -2733,14 +2619,14 @@
               "team_name": "Cincinnati Bearcats",
               "team_abbr": "CIN",
               "odds": 410,
-              "model_prob": 0.16164,
+              "model_prob": 0.17031,
               "implied_prob": 0.18813,
-              "edge_pp": -2.649265,
-              "fair_odds": 519,
+              "edge_pp": -1.782148,
+              "fair_odds": 487,
               "sample": 8.0,
-              "team_sample": 9.0,
+              "team_sample": 8.0,
               "opp_sample": 8.0,
-              "team_games": 5,
+              "team_games": 4,
               "opp_games": 4,
               "prior_credit": 4.0
             },
@@ -2750,15 +2636,15 @@
               "team_name": "Alabama Crimson Tide",
               "team_abbr": "ALA",
               "odds": -550,
-              "model_prob": 0.83836,
+              "model_prob": 0.82969,
               "implied_prob": 0.81187,
-              "edge_pp": 2.649265,
-              "fair_odds": -519,
+              "edge_pp": 1.782148,
+              "fair_odds": -487,
               "sample": 8.0,
               "team_sample": 8.0,
-              "opp_sample": 9.0,
+              "opp_sample": 8.0,
               "team_games": 4,
-              "opp_games": 5,
+              "opp_games": 4,
               "prior_credit": 4.0
             }
           ],
@@ -2789,13 +2675,7 @@
               "state": "FL",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 68.0,
-              "wind_mph": 8.3,
-              "gust_mph": 10.3,
-              "precip_pct": 0,
-              "snow_in": 0.0
-            },
+            "weather": null,
             "flags": []
           }
         },
@@ -2807,15 +2687,15 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": -1.5,
-          "spread_details": "BYU -1.5",
+          "spread": 1.5,
+          "spread_details": "IU -1.5",
           "total": 44.5,
           "home": {
             "id": "252",
             "name": "BYU Cougars",
             "abbr": "BYU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-            "elo": 1726.5,
+            "elo": 1713.5,
             "moneyline": -112
           },
           "away": {
@@ -2823,7 +2703,7 @@
             "name": "Indiana Hoosiers",
             "abbr": "IU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-            "elo": 1883.0,
+            "elo": 1870.3,
             "moneyline": -108
           },
           "legs": [
@@ -2833,15 +2713,15 @@
               "team_name": "Indiana Hoosiers",
               "team_abbr": "IU",
               "odds": -108,
-              "model_prob": 0.64202,
+              "model_prob": 0.64245,
               "implied_prob": 0.49567,
-              "edge_pp": 14.635294,
-              "fair_odds": -179,
-              "sample": 9.0,
-              "team_sample": 9.0,
-              "opp_sample": 9.0,
-              "team_games": 5,
-              "opp_games": 5,
+              "edge_pp": 14.677987,
+              "fair_odds": -180,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
               "prior_credit": 4.0
             },
             {
@@ -2850,15 +2730,15 @@
               "team_name": "BYU Cougars",
               "team_abbr": "BYU",
               "odds": -112,
-              "model_prob": 0.35798,
+              "model_prob": 0.35755,
               "implied_prob": 0.50433,
-              "edge_pp": -14.635294,
-              "fair_odds": 179,
-              "sample": 9.0,
-              "team_sample": 9.0,
-              "opp_sample": 9.0,
-              "team_games": 5,
-              "opp_games": 5,
+              "edge_pp": -14.677987,
+              "fair_odds": 180,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
               "prior_credit": 4.0
             }
           ],
@@ -2889,13 +2769,7 @@
               "state": "UT",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 38.0,
-              "wind_mph": 2.0,
-              "gust_mph": 2.5,
-              "precip_pct": 1,
-              "snow_in": 0.0
-            },
+            "weather": null,
             "flags": []
           }
         },
@@ -2915,7 +2789,7 @@
             "name": "Tennessee Volunteers",
             "abbr": "TENN",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-            "elo": 1741.0,
+            "elo": 1739.9,
             "moneyline": -225
           },
           "away": {
@@ -2923,7 +2797,7 @@
             "name": "Iowa Hawkeyes",
             "abbr": "IOWA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-            "elo": 1795.5,
+            "elo": 1784.5,
             "moneyline": 185
           },
           "legs": [
@@ -2933,14 +2807,14 @@
               "team_name": "Iowa Hawkeyes",
               "team_abbr": "IOWA",
               "odds": 185,
-              "model_prob": 0.49926,
+              "model_prob": 0.48492,
               "implied_prob": 0.33635,
-              "edge_pp": 16.291223,
-              "fair_odds": 100,
+              "edge_pp": 14.856381,
+              "fair_odds": 106,
               "sample": 8.0,
-              "team_sample": 9.0,
+              "team_sample": 8.0,
               "opp_sample": 8.0,
-              "team_games": 5,
+              "team_games": 4,
               "opp_games": 4,
               "prior_credit": 4.0
             },
@@ -2950,15 +2824,15 @@
               "team_name": "Tennessee Volunteers",
               "team_abbr": "TENN",
               "odds": -225,
-              "model_prob": 0.50074,
+              "model_prob": 0.51508,
               "implied_prob": 0.66365,
-              "edge_pp": -16.291223,
-              "fair_odds": -100,
+              "edge_pp": -14.856381,
+              "fair_odds": -106,
               "sample": 8.0,
               "team_sample": 8.0,
-              "opp_sample": 9.0,
+              "opp_sample": 8.0,
               "team_games": 4,
-              "opp_games": 5,
+              "opp_games": 4,
               "prior_credit": 4.0
             }
           ],
@@ -2989,13 +2863,7 @@
               "state": "TN",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 38.4,
-              "wind_mph": 4.0,
-              "gust_mph": 5.4,
-              "precip_pct": 6,
-              "snow_in": 0.0
-            },
+            "weather": null,
             "flags": []
           }
         },
@@ -3015,7 +2883,7 @@
             "name": "Texas Longhorns",
             "abbr": "TEX",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-            "elo": 1785.9,
+            "elo": 1773.6,
             "moneyline": -1200
           },
           "away": {
@@ -3023,7 +2891,7 @@
             "name": "Boise State Broncos",
             "abbr": "BOIS",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-            "elo": 1617.2,
+            "elo": 1610.8,
             "moneyline": 750
           },
           "legs": [
@@ -3033,15 +2901,15 @@
               "team_name": "Boise State Broncos",
               "team_abbr": "BOIS",
               "odds": 750,
-              "model_prob": 0.21618,
+              "model_prob": 0.22202,
               "implied_prob": 0.11304,
-              "edge_pp": 10.313789,
-              "fair_odds": 363,
-              "sample": 10.0,
-              "team_sample": 10.0,
-              "opp_sample": 10.0,
-              "team_games": 6,
-              "opp_games": 6,
+              "edge_pp": 10.898124,
+              "fair_odds": 350,
+              "sample": 9.0,
+              "team_sample": 9.0,
+              "opp_sample": 9.0,
+              "team_games": 5,
+              "opp_games": 5,
               "prior_credit": 4.0
             },
             {
@@ -3050,15 +2918,15 @@
               "team_name": "Texas Longhorns",
               "team_abbr": "TEX",
               "odds": -1200,
-              "model_prob": 0.78382,
+              "model_prob": 0.77798,
               "implied_prob": 0.88696,
-              "edge_pp": -10.313789,
-              "fair_odds": -363,
-              "sample": 10.0,
-              "team_sample": 10.0,
-              "opp_sample": 10.0,
-              "team_games": 6,
-              "opp_games": 6,
+              "edge_pp": -10.898124,
+              "fair_odds": -350,
+              "sample": 9.0,
+              "team_sample": 9.0,
+              "opp_sample": 9.0,
+              "team_games": 5,
+              "opp_games": 5,
               "prior_credit": 4.0
             }
           ],
@@ -3090,9 +2958,9 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 62.4,
-              "wind_mph": 5.2,
-              "gust_mph": 7.6,
+              "temp_f": 59.0,
+              "wind_mph": 5.3,
+              "gust_mph": 10.5,
               "precip_pct": 0,
               "snow_in": 0.0
             },
@@ -3107,24 +2975,24 @@
           "status": "Scheduled",
           "neutral": false,
           "provider": "DraftKings",
-          "spread": -7.0,
-          "spread_details": "MIA -7",
-          "total": 64.5,
+          "spread": -7.5,
+          "spread_details": "MIA -7.5",
+          "total": 62.5,
           "home": {
             "id": "2390",
             "name": "Miami Hurricanes",
             "abbr": "MIA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-            "elo": 1778.6,
-            "moneyline": -265
+            "elo": 1767.7,
+            "moneyline": -345
           },
           "away": {
             "id": "2641",
             "name": "Texas Tech Red Raiders",
             "abbr": "TTU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-            "elo": 1805.6,
-            "moneyline": 215
+            "elo": 1789.6,
+            "moneyline": 275
           },
           "legs": [
             {
@@ -3132,16 +3000,16 @@
               "team_id": "2641",
               "team_name": "Texas Tech Red Raiders",
               "team_abbr": "TTU",
-              "odds": 215,
-              "model_prob": 0.45982,
-              "implied_prob": 0.30423,
-              "edge_pp": 15.559103,
-              "fair_odds": 117,
-              "sample": 10.0,
-              "team_sample": 10.0,
-              "opp_sample": 10.0,
-              "team_games": 6,
-              "opp_games": 6,
+              "odds": 275,
+              "model_prob": 0.45246,
+              "implied_prob": 0.25593,
+              "edge_pp": 19.652829,
+              "fair_odds": 121,
+              "sample": 9.0,
+              "team_sample": 9.0,
+              "opp_sample": 9.0,
+              "team_games": 5,
+              "opp_games": 5,
               "prior_credit": 4.0
             },
             {
@@ -3149,16 +3017,16 @@
               "team_id": "2390",
               "team_name": "Miami Hurricanes",
               "team_abbr": "MIA",
-              "odds": -265,
-              "model_prob": 0.54018,
-              "implied_prob": 0.69577,
-              "edge_pp": -15.559103,
-              "fair_odds": -117,
-              "sample": 10.0,
-              "team_sample": 10.0,
-              "opp_sample": 10.0,
-              "team_games": 6,
-              "opp_games": 6,
+              "odds": -345,
+              "model_prob": 0.54754,
+              "implied_prob": 0.74407,
+              "edge_pp": -19.652829,
+              "fair_odds": -121,
+              "sample": 9.0,
+              "team_sample": 9.0,
+              "opp_sample": 9.0,
+              "team_games": 5,
+              "opp_games": 5,
               "prior_credit": 4.0
             }
           ],
@@ -3190,17 +3058,17 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 75.1,
-              "wind_mph": 10.8,
-              "gust_mph": 20.4,
-              "precip_pct": 13,
+              "temp_f": 76.0,
+              "wind_mph": 12.8,
+              "gust_mph": 16.3,
+              "precip_pct": 6,
               "snow_in": 0.0
             },
             "flags": [
               {
                 "kind": "wind",
-                "severity": "high",
-                "text": "Wind 11 mph, gusting 20 \u2014 kicking and the deep ball suffer"
+                "severity": "low",
+                "text": "Breezy: 13 mph, gusting 16"
               }
             ]
           }
@@ -3221,7 +3089,7 @@
             "name": "Middle Tennessee Blue Raiders",
             "abbr": "MTSU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
-            "elo": 1388.0,
+            "elo": 1383.6,
             "moneyline": 185
           },
           "away": {
@@ -3229,7 +3097,7 @@
             "name": "App State Mountaineers",
             "abbr": "APP",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
-            "elo": 1341.0,
+            "elo": 1360.8,
             "moneyline": -225
           },
           "legs": [
@@ -3239,14 +3107,14 @@
               "team_name": "App State Mountaineers",
               "team_abbr": "APP",
               "odds": -225,
-              "model_prob": 0.43272,
+              "model_prob": 0.46723,
               "implied_prob": 0.66365,
-              "edge_pp": -23.092607,
-              "fair_odds": 131,
-              "sample": 8.0,
-              "team_sample": 8.0,
+              "edge_pp": -19.641837,
+              "fair_odds": 114,
+              "sample": 7.0,
+              "team_sample": 7.0,
               "opp_sample": 8.0,
-              "team_games": 4,
+              "team_games": 3,
               "opp_games": 4,
               "prior_credit": 4.0
             },
@@ -3256,15 +3124,15 @@
               "team_name": "Middle Tennessee Blue Raiders",
               "team_abbr": "MTSU",
               "odds": 185,
-              "model_prob": 0.56728,
+              "model_prob": 0.53277,
               "implied_prob": 0.33635,
-              "edge_pp": 23.092607,
-              "fair_odds": -131,
-              "sample": 8.0,
+              "edge_pp": 19.641837,
+              "fair_odds": -114,
+              "sample": 7.0,
               "team_sample": 8.0,
-              "opp_sample": 8.0,
+              "opp_sample": 7.0,
               "team_games": 4,
-              "opp_games": 4,
+              "opp_games": 3,
               "prior_credit": 4.0
             }
           ],
@@ -3296,17 +3164,17 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 50.3,
-              "wind_mph": 8.7,
-              "gust_mph": 26.6,
-              "precip_pct": 0,
+              "temp_f": 50.2,
+              "wind_mph": 8.5,
+              "gust_mph": 23.3,
+              "precip_pct": 1,
               "snow_in": 0.0
             },
             "flags": [
               {
                 "kind": "wind",
                 "severity": "high",
-                "text": "Wind 9 mph, gusting 27 \u2014 kicking and the deep ball suffer"
+                "text": "Wind 8 mph, gusting 23 \u2014 kicking and the deep ball suffer"
               }
             ]
           }
@@ -3327,7 +3195,7 @@
             "name": "Texas State Bobcats",
             "abbr": "TXST",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-            "elo": 1550.7,
+            "elo": 1559.2,
             "moneyline": -440
           },
           "away": {
@@ -3335,7 +3203,7 @@
             "name": "Western Michigan Broncos",
             "abbr": "WMU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
-            "elo": 1595.7,
+            "elo": 1587.4,
             "moneyline": 340
           },
           "legs": [
@@ -3345,15 +3213,15 @@
               "team_name": "Western Michigan Broncos",
               "team_abbr": "WMU",
               "odds": 340,
-              "model_prob": 0.5643,
+              "model_prob": 0.54046,
               "implied_prob": 0.21809,
-              "edge_pp": 34.620726,
-              "fair_odds": -130,
-              "sample": 8.0,
-              "team_sample": 8.0,
-              "opp_sample": 9.0,
-              "team_games": 4,
-              "opp_games": 5,
+              "edge_pp": 32.237128,
+              "fair_odds": -118,
+              "sample": 7.0,
+              "team_sample": 7.0,
+              "opp_sample": 8.0,
+              "team_games": 3,
+              "opp_games": 4,
               "prior_credit": 4.0
             },
             {
@@ -3362,15 +3230,15 @@
               "team_name": "Texas State Bobcats",
               "team_abbr": "TXST",
               "odds": -440,
-              "model_prob": 0.4357,
+              "model_prob": 0.45954,
               "implied_prob": 0.78191,
-              "edge_pp": -34.620726,
-              "fair_odds": 130,
-              "sample": 8.0,
-              "team_sample": 9.0,
-              "opp_sample": 8.0,
-              "team_games": 5,
-              "opp_games": 4,
+              "edge_pp": -32.237128,
+              "fair_odds": 118,
+              "sample": 7.0,
+              "team_sample": 8.0,
+              "opp_sample": 7.0,
+              "team_games": 4,
+              "opp_games": 3,
               "prior_credit": 4.0
             }
           ],
@@ -3402,13 +3270,19 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 34.5,
-              "wind_mph": 9.6,
-              "gust_mph": 14.5,
-              "precip_pct": 25,
+              "temp_f": 34.2,
+              "wind_mph": 16.1,
+              "gust_mph": 26.6,
+              "precip_pct": 18,
               "snow_in": 0.0
             },
-            "flags": []
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "high",
+                "text": "Wind 16 mph, gusting 27 \u2014 kicking and the deep ball suffer"
+              }
+            ]
           }
         },
         {
@@ -3427,7 +3301,7 @@
             "name": "Miami (OH) RedHawks",
             "abbr": "M-OH",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
-            "elo": 1573.6,
+            "elo": 1572.8,
             "moneyline": 120
           },
           "away": {
@@ -3435,7 +3309,7 @@
             "name": "Delaware Blue Hens",
             "abbr": "DEL",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
-            "elo": 1430.4,
+            "elo": 1435.3,
             "moneyline": -142
           },
           "legs": [
@@ -3445,10 +3319,10 @@
               "team_name": "Delaware Blue Hens",
               "team_abbr": "DEL",
               "odds": -142,
-              "model_prob": 0.30492,
+              "model_prob": 0.31173,
               "implied_prob": 0.56349,
-              "edge_pp": -25.857671,
-              "fair_odds": 228,
+              "edge_pp": -25.176053,
+              "fair_odds": 221,
               "sample": 8.0,
               "team_sample": 8.0,
               "opp_sample": 8.0,
@@ -3462,10 +3336,10 @@
               "team_name": "Miami (OH) RedHawks",
               "team_abbr": "M-OH",
               "odds": 120,
-              "model_prob": 0.69508,
+              "model_prob": 0.68827,
               "implied_prob": 0.43651,
-              "edge_pp": 25.857671,
-              "fair_odds": -228,
+              "edge_pp": 25.176053,
+              "fair_odds": -221,
               "sample": 8.0,
               "team_sample": 8.0,
               "opp_sample": 8.0,
@@ -3501,8 +3375,25 @@
               "state": "",
               "indoor": false
             },
-            "weather": null,
-            "flags": []
+            "weather": {
+              "temp_f": 83.8,
+              "wind_mph": 7.1,
+              "gust_mph": 18.8,
+              "precip_pct": 55,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "low",
+                "text": "Breezy: 7 mph, gusting 19"
+              },
+              {
+                "kind": "rain",
+                "severity": "low",
+                "text": "55% chance of rain"
+              }
+            ]
           }
         },
         {
@@ -3521,7 +3412,7 @@
             "name": "Georgia Southern Eagles",
             "abbr": "GASO",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-            "elo": 1718.8,
+            "elo": 1700.6,
             "moneyline": -290
           },
           "away": {
@@ -3529,7 +3420,7 @@
             "name": "Toledo Rockets",
             "abbr": "TOL",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
-            "elo": 1630.0,
+            "elo": 1630.6,
             "moneyline": 235
           },
           "legs": [
@@ -3539,15 +3430,15 @@
               "team_name": "Toledo Rockets",
               "team_abbr": "TOL",
               "odds": 235,
-              "model_prob": 0.37479,
+              "model_prob": 0.40069,
               "implied_prob": 0.28645,
-              "edge_pp": 8.834331,
-              "fair_odds": 167,
+              "edge_pp": 11.423926,
+              "fair_odds": 150,
               "sample": 9.0,
               "team_sample": 9.0,
-              "opp_sample": 10.0,
+              "opp_sample": 9.0,
               "team_games": 5,
-              "opp_games": 6,
+              "opp_games": 5,
               "prior_credit": 4.0
             },
             {
@@ -3556,14 +3447,14 @@
               "team_name": "Georgia Southern Eagles",
               "team_abbr": "GASO",
               "odds": -290,
-              "model_prob": 0.62521,
+              "model_prob": 0.59931,
               "implied_prob": 0.71355,
-              "edge_pp": -8.834331,
-              "fair_odds": -167,
+              "edge_pp": -11.423926,
+              "fair_odds": -150,
               "sample": 9.0,
-              "team_sample": 10.0,
+              "team_sample": 9.0,
               "opp_sample": 9.0,
-              "team_games": 6,
+              "team_games": 5,
               "opp_games": 5,
               "prior_credit": 4.0
             }
@@ -3595,7 +3486,13 @@
               "state": "FL",
               "indoor": false
             },
-            "weather": null,
+            "weather": {
+              "temp_f": 70.9,
+              "wind_mph": 11.0,
+              "gust_mph": 11.0,
+              "precip_pct": 15,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -3609,13 +3506,13 @@
           "provider": "DraftKings",
           "spread": -6.0,
           "spread_details": "WASH -6",
-          "total": 49.5,
+          "total": 50.5,
           "home": {
             "id": "264",
             "name": "Washington Huskies",
             "abbr": "WASH",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-            "elo": 1771.5,
+            "elo": 1752.4,
             "moneyline": -230
           },
           "away": {
@@ -3623,7 +3520,7 @@
             "name": "Arizona State Sun Devils",
             "abbr": "ASU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-            "elo": 1523.7,
+            "elo": 1535.7,
             "moneyline": 190
           },
           "legs": [
@@ -3633,15 +3530,15 @@
               "team_name": "Arizona State Sun Devils",
               "team_abbr": "ASU",
               "odds": 190,
-              "model_prob": 0.19366,
+              "model_prob": 0.22308,
               "implied_prob": 0.33099,
-              "edge_pp": -13.733773,
-              "fair_odds": 416,
-              "sample": 9.0,
-              "team_sample": 9.0,
-              "opp_sample": 9.0,
-              "team_games": 5,
-              "opp_games": 5,
+              "edge_pp": -10.791593,
+              "fair_odds": 348,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
               "prior_credit": 4.0
             },
             {
@@ -3650,15 +3547,15 @@
               "team_name": "Washington Huskies",
               "team_abbr": "WASH",
               "odds": -230,
-              "model_prob": 0.80634,
+              "model_prob": 0.77692,
               "implied_prob": 0.66901,
-              "edge_pp": 13.733773,
-              "fair_odds": -416,
-              "sample": 9.0,
-              "team_sample": 9.0,
-              "opp_sample": 9.0,
-              "team_games": 5,
-              "opp_games": 5,
+              "edge_pp": 10.791593,
+              "fair_odds": -348,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
               "prior_credit": 4.0
             }
           ],
@@ -3689,8 +3586,20 @@
               "state": "LA",
               "indoor": false
             },
-            "weather": null,
-            "flags": []
+            "weather": {
+              "temp_f": 63.3,
+              "wind_mph": 5.5,
+              "gust_mph": 29.1,
+              "precip_pct": 35,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "high",
+                "text": "Wind 6 mph, gusting 29 \u2014 kicking and the deep ball suffer"
+              }
+            ]
           }
         },
         {
@@ -3709,7 +3618,7 @@
             "name": "Jacksonville State Gamecocks",
             "abbr": "JXST",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-            "elo": 1587.6,
+            "elo": 1585.8,
             "moneyline": 114
           },
           "away": {
@@ -3717,7 +3626,7 @@
             "name": "Louisiana Ragin' Cajuns",
             "abbr": "UL",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
-            "elo": 1516.9,
+            "elo": 1521.3,
             "moneyline": -135
           },
           "legs": [
@@ -3727,10 +3636,10 @@
               "team_name": "Louisiana Ragin' Cajuns",
               "team_abbr": "UL",
               "odds": -135,
-              "model_prob": 0.39959,
+              "model_prob": 0.40831,
               "implied_prob": 0.55144,
-              "edge_pp": -15.185259,
-              "fair_odds": 150,
+              "edge_pp": -14.313027,
+              "fair_odds": 145,
               "sample": 7.0,
               "team_sample": 7.0,
               "opp_sample": 9.0,
@@ -3744,10 +3653,10 @@
               "team_name": "Jacksonville State Gamecocks",
               "team_abbr": "JXST",
               "odds": 114,
-              "model_prob": 0.60041,
+              "model_prob": 0.59169,
               "implied_prob": 0.44856,
-              "edge_pp": 15.185259,
-              "fair_odds": -150,
+              "edge_pp": 14.313027,
+              "fair_odds": -145,
               "sample": 7.0,
               "team_sample": 9.0,
               "opp_sample": 7.0,
@@ -3803,16 +3712,16 @@
             "name": "Air Force Falcons",
             "abbr": "AFA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-            "elo": 1503.0,
-            "moneyline": -305
+            "elo": 1479.1,
+            "moneyline": -325
           },
           "away": {
             "id": "2636",
             "name": "UTSA Roadrunners",
             "abbr": "UTSA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-            "elo": 1589.6,
-            "moneyline": 245
+            "elo": 1590.5,
+            "moneyline": 260
           },
           "legs": [
             {
@@ -3820,16 +3729,16 @@
               "team_id": "2636",
               "team_name": "UTSA Roadrunners",
               "team_abbr": "UTSA",
-              "odds": 245,
-              "model_prob": 0.62204,
-              "implied_prob": 0.27792,
-              "edge_pp": 34.411614,
-              "fair_odds": -165,
-              "sample": 9.0,
+              "odds": 260,
+              "model_prob": 0.65497,
+              "implied_prob": 0.26646,
+              "edge_pp": 38.851335,
+              "fair_odds": -190,
+              "sample": 8.0,
               "team_sample": 9.0,
-              "opp_sample": 9.0,
+              "opp_sample": 8.0,
               "team_games": 5,
-              "opp_games": 5,
+              "opp_games": 4,
               "prior_credit": 4.0
             },
             {
@@ -3837,15 +3746,15 @@
               "team_id": "2005",
               "team_name": "Air Force Falcons",
               "team_abbr": "AFA",
-              "odds": -305,
-              "model_prob": 0.37796,
-              "implied_prob": 0.72208,
-              "edge_pp": -34.411614,
-              "fair_odds": 165,
-              "sample": 9.0,
-              "team_sample": 9.0,
+              "odds": -325,
+              "model_prob": 0.34503,
+              "implied_prob": 0.73354,
+              "edge_pp": -38.851335,
+              "fair_odds": 190,
+              "sample": 8.0,
+              "team_sample": 8.0,
               "opp_sample": 9.0,
-              "team_games": 5,
+              "team_games": 4,
               "opp_games": 5,
               "prior_credit": 4.0
             }
@@ -3897,7 +3806,7 @@
             "name": "Oregon State Beavers",
             "abbr": "ORST",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-            "elo": 1411.3,
+            "elo": 1415.6,
             "moneyline": -130
           },
           "away": {
@@ -3905,7 +3814,7 @@
             "name": "Stanford Cardinal",
             "abbr": "STAN",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-            "elo": 1524.2,
+            "elo": 1544.4,
             "moneyline": 110
           },
           "legs": [
@@ -3915,15 +3824,15 @@
               "team_name": "Stanford Cardinal",
               "team_abbr": "STAN",
               "odds": 110,
-              "model_prob": 0.65706,
+              "model_prob": 0.67733,
               "implied_prob": 0.45726,
-              "edge_pp": 19.980639,
-              "fair_odds": -192,
-              "sample": 8.0,
-              "team_sample": 8.0,
-              "opp_sample": 9.0,
-              "team_games": 4,
-              "opp_games": 5,
+              "edge_pp": 22.007817,
+              "fair_odds": -210,
+              "sample": 7.0,
+              "team_sample": 7.0,
+              "opp_sample": 8.0,
+              "team_games": 3,
+              "opp_games": 4,
               "prior_credit": 4.0
             },
             {
@@ -3932,15 +3841,15 @@
               "team_name": "Oregon State Beavers",
               "team_abbr": "ORST",
               "odds": -130,
-              "model_prob": 0.34294,
+              "model_prob": 0.32267,
               "implied_prob": 0.54274,
-              "edge_pp": -19.980639,
-              "fair_odds": 192,
-              "sample": 8.0,
-              "team_sample": 9.0,
-              "opp_sample": 8.0,
-              "team_games": 5,
-              "opp_games": 4,
+              "edge_pp": -22.007817,
+              "fair_odds": 210,
+              "sample": 7.0,
+              "team_sample": 8.0,
+              "opp_sample": 7.0,
+              "team_games": 4,
+              "opp_games": 3,
               "prior_credit": 4.0
             }
           ],
@@ -3985,13 +3894,13 @@
           "provider": "DraftKings",
           "spread": 3.0,
           "spread_details": "LIB -3",
-          "total": 41.5,
+          "total": 43.5,
           "home": {
             "id": "167",
             "name": "New Mexico Lobos",
             "abbr": "UNM",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-            "elo": 1642.6,
+            "elo": 1632.9,
             "moneyline": 130
           },
           "away": {
@@ -3999,7 +3908,7 @@
             "name": "Liberty Flames",
             "abbr": "LIB",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-            "elo": 1557.6,
+            "elo": 1526.2,
             "moneyline": -155
           },
           "legs": [
@@ -4009,15 +3918,15 @@
               "team_name": "Liberty Flames",
               "team_abbr": "LIB",
               "odds": -155,
-              "model_prob": 0.38013,
+              "model_prob": 0.35118,
               "implied_prob": 0.58299,
-              "edge_pp": -20.286328,
-              "fair_odds": 163,
-              "sample": 10.0,
-              "team_sample": 10.0,
-              "opp_sample": 10.0,
-              "team_games": 6,
-              "opp_games": 6,
+              "edge_pp": -23.181363,
+              "fair_odds": 185,
+              "sample": 9.0,
+              "team_sample": 9.0,
+              "opp_sample": 9.0,
+              "team_games": 5,
+              "opp_games": 5,
               "prior_credit": 4.0
             },
             {
@@ -4026,15 +3935,15 @@
               "team_name": "New Mexico Lobos",
               "team_abbr": "UNM",
               "odds": 130,
-              "model_prob": 0.61987,
+              "model_prob": 0.64882,
               "implied_prob": 0.41701,
-              "edge_pp": 20.286328,
-              "fair_odds": -163,
-              "sample": 10.0,
-              "team_sample": 10.0,
-              "opp_sample": 10.0,
-              "team_games": 6,
-              "opp_games": 6,
+              "edge_pp": 23.181363,
+              "fair_odds": -185,
+              "sample": 9.0,
+              "team_sample": 9.0,
+              "opp_sample": 9.0,
+              "team_games": 5,
+              "opp_games": 5,
               "prior_credit": 4.0
             }
           ],
@@ -4068,6 +3977,194 @@
             "weather": null,
             "flags": []
           }
+        },
+        {
+          "event_id": "401874415",
+          "name": "Wyoming Cowboys at Tulane Green Wave",
+          "short_name": "WYO VS TULN",
+          "kickoff": "2026-12-24T19:30Z",
+          "status": "Scheduled",
+          "neutral": true,
+          "provider": "DraftKings",
+          "spread": 2.5,
+          "spread_details": "WYO -2.5",
+          "total": 45.5,
+          "home": {
+            "id": "2655",
+            "name": "Tulane Green Wave",
+            "abbr": "TULN",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+            "elo": 1465.7,
+            "moneyline": 110
+          },
+          "away": {
+            "id": "2751",
+            "name": "Wyoming Cowboys",
+            "abbr": "WYO",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+            "elo": 1397.7,
+            "moneyline": -130
+          },
+          "legs": [
+            {
+              "side": "away",
+              "team_id": "2751",
+              "team_name": "Wyoming Cowboys",
+              "team_abbr": "WYO",
+              "odds": -130,
+              "model_prob": 0.4034,
+              "implied_prob": 0.54274,
+              "edge_pp": -13.934722,
+              "fair_odds": 148,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
+              "prior_credit": 4.0
+            },
+            {
+              "side": "home",
+              "team_id": "2655",
+              "team_name": "Tulane Green Wave",
+              "team_abbr": "TULN",
+              "odds": 110,
+              "model_prob": 0.5966,
+              "implied_prob": 0.45726,
+              "edge_pp": 13.934722,
+              "fair_odds": -148,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
+              "prior_credit": 4.0
+            }
+          ],
+          "context": {
+            "injuries": {
+              "home": {
+                "count": 0,
+                "long_term": 0,
+                "qb_out": 0,
+                "qbs": [],
+                "players": []
+              },
+              "away": {
+                "count": 0,
+                "long_term": 0,
+                "qb_out": 0,
+                "qbs": [],
+                "players": []
+              },
+              "source": "empty",
+              "teams_covered": 0,
+              "teams_playing": 36,
+              "error": null
+            },
+            "venue": {
+              "venue": "University Stadium (NM)",
+              "city": "Albuquerque",
+              "state": "NM",
+              "indoor": false
+            },
+            "weather": null,
+            "flags": []
+          }
+        },
+        {
+          "event_id": "401874416",
+          "name": "San Diego State Aztecs at UNLV Rebels",
+          "short_name": "SDSU VS UNLV",
+          "kickoff": "2026-12-25T00:00Z",
+          "status": "Scheduled",
+          "neutral": true,
+          "provider": "DraftKings",
+          "spread": -2.5,
+          "spread_details": "UNLV -2.5",
+          "total": 51.5,
+          "home": {
+            "id": "2439",
+            "name": "UNLV Rebels",
+            "abbr": "UNLV",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+            "elo": 1574.3,
+            "moneyline": -130
+          },
+          "away": {
+            "id": "21",
+            "name": "San Diego State Aztecs",
+            "abbr": "SDSU",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+            "elo": 1514.7,
+            "moneyline": 110
+          },
+          "legs": [
+            {
+              "side": "away",
+              "team_id": "21",
+              "team_name": "San Diego State Aztecs",
+              "team_abbr": "SDSU",
+              "odds": 110,
+              "model_prob": 0.41508,
+              "implied_prob": 0.45726,
+              "edge_pp": -4.217823,
+              "fair_odds": 141,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
+              "prior_credit": 4.0
+            },
+            {
+              "side": "home",
+              "team_id": "2439",
+              "team_name": "UNLV Rebels",
+              "team_abbr": "UNLV",
+              "odds": -130,
+              "model_prob": 0.58492,
+              "implied_prob": 0.54274,
+              "edge_pp": 4.217823,
+              "fair_odds": -141,
+              "sample": 8.0,
+              "team_sample": 8.0,
+              "opp_sample": 8.0,
+              "team_games": 4,
+              "opp_games": 4,
+              "prior_credit": 4.0
+            }
+          ],
+          "context": {
+            "injuries": {
+              "home": {
+                "count": 0,
+                "long_term": 0,
+                "qb_out": 0,
+                "qbs": [],
+                "players": []
+              },
+              "away": {
+                "count": 0,
+                "long_term": 0,
+                "qb_out": 0,
+                "qbs": [],
+                "players": []
+              },
+              "source": "empty",
+              "teams_covered": 0,
+              "teams_playing": 36,
+              "error": null
+            },
+            "venue": {
+              "venue": "Clarence T.C. Ching Athletics Complex",
+              "city": "Honolulu",
+              "state": "HI",
+              "indoor": false
+            },
+            "weather": null,
+            "flags": []
+          }
         }
       ],
       "teasers": {
@@ -4086,6 +4183,20 @@
             "band": "dog +1.5..+2.5",
             "prob": 0.7063,
             "push_risk": false
+          },
+          {
+            "event_id": "401874298",
+            "matchup": "TTU @ MIA",
+            "kickoff": "2026-12-20T00:30Z",
+            "team_abbr": "MIA",
+            "team_name": "Miami Hurricanes",
+            "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+            "spread": -7.5,
+            "source": "DraftKings",
+            "teased": -1.5,
+            "band": "fav -8.5..-7.5",
+            "prob": 0.7063,
+            "push_risk": false
           }
         ],
         "per_leg_rate": 0.7063,
@@ -4093,23 +4204,27 @@
         "provider": "DraftKings",
         "provider_is_mine": false,
         "captured_at": null,
+        "max_price_best": 101,
+        "max_price_worst": 101,
+        "max_price_best_se": 113,
+        "at_my_books": [
+          {
+            "book": "BetMGM",
+            "playable": false,
+            "reason": "BetMGM does not offer teasers (2026-09-13)",
+            "quoted": null
+          },
+          {
+            "book": "FanDuel",
+            "playable": false,
+            "reason": "FanDuel quotes -134 on 2 legs, needs +113 \u2014 refused",
+            "quoted": -134
+          }
+        ],
+        "playable": false,
         "ten": {
           "points": 10.0,
           "legs": [
-            {
-              "event_id": "401874403",
-              "matchup": "KENN VS TLSA",
-              "kickoff": "2026-12-15T22:30Z",
-              "team_abbr": "KENN",
-              "team_name": "Kennesaw State Owls",
-              "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
-              "spread": 3.5,
-              "source": "DraftKings",
-              "teased": 13.5,
-              "band": "dog +1.5..+3.5",
-              "prob": 0.7723,
-              "push_risk": false
-            },
             {
               "event_id": "401874405",
               "matchup": "CONN @ FAU",
@@ -4129,25 +4244,7 @@
           "per_leg_stderr": 0.0147,
           "provider": "DraftKings",
           "provider_is_mine": false,
-          "captured_at": null,
-          "max_price_best": -147,
-          "max_price_worst": -147,
-          "max_price_best_se": -134,
-          "at_my_books": [
-            {
-              "book": "BetMGM",
-              "playable": false,
-              "reason": "BetMGM does not offer teasers (2026-09-13)",
-              "quoted": null
-            },
-            {
-              "book": "FanDuel",
-              "playable": true,
-              "reason": "FanDuel quotes -134, clears -134",
-              "quoted": -134
-            }
-          ],
-          "playable": true
+          "captured_at": null
         },
         "ladder": {
           "6": {
@@ -4203,95 +4300,95 @@
           "team_id": "61",
           "name": "Georgia Bulldogs",
           "abbr": "UGA",
-          "elo": 1947.1,
-          "games": 6,
+          "elo": 1930.1,
+          "games": 5,
           "prior_games": 14
         },
         {
           "team_id": "84",
           "name": "Indiana Hoosiers",
           "abbr": "IU",
-          "elo": 1883.0,
-          "games": 5,
+          "elo": 1870.3,
+          "games": 4,
           "prior_games": 16
         },
         {
           "team_id": "87",
           "name": "Notre Dame Fighting Irish",
           "abbr": "ND",
-          "elo": 1871.2,
-          "games": 5,
+          "elo": 1846.9,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "254",
           "name": "Utah Utes",
           "abbr": "UTAH",
-          "elo": 1842.0,
-          "games": 6,
+          "elo": 1820.6,
+          "games": 5,
           "prior_games": 13
         },
         {
           "team_id": "2483",
           "name": "Oregon Ducks",
           "abbr": "ORE",
-          "elo": 1812.2,
-          "games": 5,
+          "elo": 1809.8,
+          "games": 4,
           "prior_games": 15
         },
         {
           "team_id": "2641",
           "name": "Texas Tech Red Raiders",
           "abbr": "TTU",
-          "elo": 1805.6,
-          "games": 6,
+          "elo": 1789.6,
+          "games": 5,
           "prior_games": 14
         },
         {
           "team_id": "2294",
           "name": "Iowa Hawkeyes",
           "abbr": "IOWA",
-          "elo": 1795.5,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "154",
-          "name": "Wake Forest Demon Deacons",
-          "abbr": "WAKE",
-          "elo": 1791.5,
-          "games": 6,
+          "elo": 1784.5,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "251",
           "name": "Texas Longhorns",
           "abbr": "TEX",
-          "elo": 1785.9,
-          "games": 6,
+          "elo": 1773.6,
+          "games": 5,
           "prior_games": 13
         },
         {
           "team_id": "2390",
           "name": "Miami Hurricanes",
           "abbr": "MIA",
-          "elo": 1778.6,
-          "games": 6,
+          "elo": 1767.7,
+          "games": 5,
           "prior_games": 16
+        },
+        {
+          "team_id": "154",
+          "name": "Wake Forest Demon Deacons",
+          "abbr": "WAKE",
+          "elo": 1762.0,
+          "games": 5,
+          "prior_games": 13
+        },
+        {
+          "team_id": "201",
+          "name": "Oklahoma Sooners",
+          "abbr": "OU",
+          "elo": 1759.2,
+          "games": 4,
+          "prior_games": 13
         },
         {
           "team_id": "264",
           "name": "Washington Huskies",
           "abbr": "WASH",
-          "elo": 1771.5,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "30",
-          "name": "USC Trojans",
-          "abbr": "USC",
-          "elo": 1749.5,
+          "elo": 1752.4,
           "games": 4,
           "prior_games": 13
         },
@@ -4299,95 +4396,95 @@
           "team_id": "2633",
           "name": "Tennessee Volunteers",
           "abbr": "TENN",
-          "elo": 1741.0,
+          "elo": 1739.9,
           "games": 4,
-          "prior_games": 13
-        },
-        {
-          "team_id": "252",
-          "name": "BYU Cougars",
-          "abbr": "BYU",
-          "elo": 1726.5,
-          "games": 5,
-          "prior_games": 14
-        },
-        {
-          "team_id": "290",
-          "name": "Georgia Southern Eagles",
-          "abbr": "GASO",
-          "elo": 1718.8,
-          "games": 6,
-          "prior_games": 13
-        },
-        {
-          "team_id": "333",
-          "name": "Alabama Crimson Tide",
-          "abbr": "ALA",
-          "elo": 1713.1,
-          "games": 4,
-          "prior_games": 15
-        },
-        {
-          "team_id": "201",
-          "name": "Oklahoma Sooners",
-          "abbr": "OU",
-          "elo": 1709.7,
-          "games": 5,
           "prior_games": 13
         },
         {
           "team_id": "194",
           "name": "Ohio State Buckeyes",
           "abbr": "OSU",
-          "elo": 1703.4,
-          "games": 5,
+          "elo": 1737.3,
+          "games": 4,
           "prior_games": 14
+        },
+        {
+          "team_id": "333",
+          "name": "Alabama Crimson Tide",
+          "abbr": "ALA",
+          "elo": 1714.6,
+          "games": 4,
+          "prior_games": 15
+        },
+        {
+          "team_id": "252",
+          "name": "BYU Cougars",
+          "abbr": "BYU",
+          "elo": 1713.5,
+          "games": 4,
+          "prior_games": 14
+        },
+        {
+          "team_id": "30",
+          "name": "USC Trojans",
+          "abbr": "USC",
+          "elo": 1702.8,
+          "games": 3,
+          "prior_games": 13
+        },
+        {
+          "team_id": "290",
+          "name": "Georgia Southern Eagles",
+          "abbr": "GASO",
+          "elo": 1700.6,
+          "games": 5,
+          "prior_games": 13
         },
         {
           "team_id": "213",
           "name": "Penn State Nittany Lions",
           "abbr": "PSU",
-          "elo": 1699.6,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "145",
-          "name": "Ole Miss Rebels",
-          "abbr": "MISS",
-          "elo": 1677.4,
-          "games": 5,
-          "prior_games": 15
-        },
-        {
-          "team_id": "97",
-          "name": "Louisville Cardinals",
-          "abbr": "LOU",
-          "elo": 1675.6,
-          "games": 5,
+          "elo": 1691.9,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "12",
           "name": "Arizona Wildcats",
           "abbr": "ARIZ",
-          "elo": 1667.7,
-          "games": 5,
+          "elo": 1685.1,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "145",
+          "name": "Ole Miss Rebels",
+          "abbr": "MISS",
+          "elo": 1675.8,
+          "games": 4,
+          "prior_games": 15
+        },
+        {
+          "team_id": "258",
+          "name": "Virginia Cavaliers",
+          "abbr": "UVA",
+          "elo": 1665.7,
+          "games": 3,
+          "prior_games": 14
+        },
+        {
+          "team_id": "97",
+          "name": "Louisville Cardinals",
+          "abbr": "LOU",
+          "elo": 1665.2,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "167",
           "name": "New Mexico Lobos",
           "abbr": "UNM",
-          "elo": 1642.6,
-          "games": 6,
-          "prior_games": 13
-        },
-        {
-          "team_id": "228",
-          "name": "Clemson Tigers",
-          "abbr": "CLEM",
-          "elo": 1633.3,
+          "elo": 1632.9,
           "games": 5,
           "prior_games": 13
         },
@@ -4395,47 +4492,71 @@
           "team_id": "256",
           "name": "James Madison Dukes",
           "abbr": "JMU",
-          "elo": 1631.1,
+          "elo": 1631.6,
           "games": 3,
-          "prior_games": 14
-        },
-        {
-          "team_id": "2649",
-          "name": "Toledo Rockets",
-          "abbr": "TOL",
-          "elo": 1630.0,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "68",
-          "name": "Boise State Broncos",
-          "abbr": "BOIS",
-          "elo": 1617.2,
-          "games": 6,
-          "prior_games": 14
-        },
-        {
-          "team_id": "2",
-          "name": "Auburn Tigers",
-          "abbr": "AUB",
-          "elo": 1613.5,
-          "games": 5,
-          "prior_games": 11
-        },
-        {
-          "team_id": "258",
-          "name": "Virginia Cavaliers",
-          "abbr": "UVA",
-          "elo": 1612.3,
-          "games": 4,
           "prior_games": 14
         },
         {
           "team_id": "2426",
           "name": "Navy Midshipmen",
           "abbr": "NAVY",
-          "elo": 1606.4,
+          "elo": 1630.8,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2649",
+          "name": "Toledo Rockets",
+          "abbr": "TOL",
+          "elo": 1630.6,
+          "games": 5,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2",
+          "name": "Auburn Tigers",
+          "abbr": "AUB",
+          "elo": 1625.6,
+          "games": 4,
+          "prior_games": 11
+        },
+        {
+          "team_id": "68",
+          "name": "Boise State Broncos",
+          "abbr": "BOIS",
+          "elo": 1610.8,
+          "games": 5,
+          "prior_games": 14
+        },
+        {
+          "team_id": "41",
+          "name": "UConn Huskies",
+          "abbr": "CONN",
+          "elo": 1610.5,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "228",
+          "name": "Clemson Tigers",
+          "abbr": "CLEM",
+          "elo": 1608.5,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "57",
+          "name": "Florida Gators",
+          "abbr": "FLA",
+          "elo": 1601.1,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "2636",
+          "name": "UTSA Roadrunners",
+          "abbr": "UTSA",
+          "elo": 1590.5,
           "games": 5,
           "prior_games": 13
         },
@@ -4443,143 +4564,111 @@
           "team_id": "2711",
           "name": "Western Michigan Broncos",
           "abbr": "WMU",
-          "elo": 1595.7,
-          "games": 4,
+          "elo": 1587.4,
+          "games": 3,
           "prior_games": 14
-        },
-        {
-          "team_id": "2636",
-          "name": "UTSA Roadrunners",
-          "abbr": "UTSA",
-          "elo": 1589.6,
-          "games": 5,
-          "prior_games": 13
         },
         {
           "team_id": "55",
           "name": "Jacksonville State Gamecocks",
           "abbr": "JXST",
-          "elo": 1587.6,
+          "elo": 1585.8,
           "games": 5,
+          "prior_games": 14
+        },
+        {
+          "team_id": "275",
+          "name": "Wisconsin Badgers",
+          "abbr": "WIS",
+          "elo": 1575.8,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "249",
+          "name": "North Texas Mean Green",
+          "abbr": "UNT",
+          "elo": 1575.6,
+          "games": 6,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2439",
+          "name": "UNLV Rebels",
+          "abbr": "UNLV",
+          "elo": 1574.3,
+          "games": 4,
           "prior_games": 14
         },
         {
           "team_id": "2628",
           "name": "TCU Horned Frogs",
           "abbr": "TCU",
-          "elo": 1585.7,
-          "games": 5,
+          "elo": 1573.2,
+          "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "150",
-          "name": "Duke Blue Devils",
-          "abbr": "DUKE",
-          "elo": 1584.9,
-          "games": 5,
-          "prior_games": 14
-        },
-        {
-          "team_id": "57",
-          "name": "Florida Gators",
-          "abbr": "FLA",
-          "elo": 1581.4,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "2439",
-          "name": "UNLV Rebels",
-          "abbr": "UNLV",
-          "elo": 1578.9,
-          "games": 5,
-          "prior_games": 14
-        },
-        {
-          "team_id": "338",
-          "name": "Kennesaw State Owls",
-          "abbr": "KENN",
-          "elo": 1578.6,
+          "team_id": "193",
+          "name": "Miami (OH) RedHawks",
+          "abbr": "M-OH",
+          "elo": 1572.8,
           "games": 4,
           "prior_games": 14
         },
         {
-          "team_id": "41",
-          "name": "UConn Huskies",
-          "abbr": "CONN",
-          "elo": 1578.1,
-          "games": 5,
+          "team_id": "349",
+          "name": "Army Black Knights",
+          "abbr": "ARMY",
+          "elo": 1572.8,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "2226",
           "name": "Florida Atlantic Owls",
           "abbr": "FAU",
-          "elo": 1577.1,
+          "elo": 1571.9,
           "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "193",
-          "name": "Miami (OH) RedHawks",
-          "abbr": "M-OH",
-          "elo": 1573.6,
+          "team_id": "150",
+          "name": "Duke Blue Devils",
+          "abbr": "DUKE",
+          "elo": 1562.4,
           "games": 4,
           "prior_games": 14
         },
         {
-          "team_id": "142",
-          "name": "Missouri Tigers",
-          "abbr": "MIZ",
-          "elo": 1569.3,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "275",
-          "name": "Wisconsin Badgers",
-          "abbr": "WIS",
-          "elo": 1560.6,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "2335",
-          "name": "Liberty Flames",
-          "abbr": "LIB",
-          "elo": 1557.6,
-          "games": 6,
+          "team_id": "326",
+          "name": "Texas State Bobcats",
+          "abbr": "TXST",
+          "elo": 1559.2,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "248",
           "name": "Houston Cougars",
           "abbr": "HOU",
-          "elo": 1557.5,
+          "elo": 1555.4,
           "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "2449",
-          "name": "North Dakota State Bison",
-          "abbr": "NDSU",
-          "elo": 1553.9,
-          "games": 5,
-          "prior_games": 0
-        },
-        {
-          "team_id": "326",
-          "name": "Texas State Bobcats",
-          "abbr": "TXST",
-          "elo": 1550.7,
-          "games": 5,
-          "prior_games": 12
+          "team_id": "158",
+          "name": "Nebraska Cornhuskers",
+          "abbr": "NEB",
+          "elo": 1554.7,
+          "games": 4,
+          "prior_games": 13
         },
         {
           "team_id": "99",
           "name": "LSU Tigers",
           "abbr": "LSU",
-          "elo": 1550.2,
+          "elo": 1551.9,
           "games": 4,
           "prior_games": 13
         },
@@ -4587,79 +4676,23 @@
           "team_id": "238",
           "name": "Vanderbilt Commodores",
           "abbr": "VAN",
-          "elo": 1548.8,
+          "elo": 1551.4,
           "games": 4,
-          "prior_games": 13
-        },
-        {
-          "team_id": "130",
-          "name": "Michigan Wolverines",
-          "abbr": "MICH",
-          "elo": 1537.2,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "2348",
-          "name": "Louisiana Tech Bulldogs",
-          "abbr": "LT",
-          "elo": 1536.8,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "249",
-          "name": "North Texas Mean Green",
-          "abbr": "UNT",
-          "elo": 1534.1,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "158",
-          "name": "Nebraska Cornhuskers",
-          "abbr": "NEB",
-          "elo": 1533.9,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "21",
-          "name": "San Diego State Aztecs",
-          "abbr": "SDSU",
-          "elo": 1533.3,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "349",
-          "name": "Army Black Knights",
-          "abbr": "ARMY",
-          "elo": 1533.0,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "151",
-          "name": "East Carolina Pirates",
-          "abbr": "ECU",
-          "elo": 1532.4,
-          "games": 5,
           "prior_games": 13
         },
         {
           "team_id": "2567",
           "name": "SMU Mustangs",
           "abbr": "SMU",
-          "elo": 1531.9,
-          "games": 5,
+          "elo": 1547.6,
+          "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "235",
-          "name": "Memphis Tigers",
-          "abbr": "MEM",
-          "elo": 1524.6,
+          "team_id": "142",
+          "name": "Missouri Tigers",
+          "abbr": "MIZ",
+          "elo": 1545.6,
           "games": 4,
           "prior_games": 13
         },
@@ -4667,47 +4700,79 @@
           "team_id": "24",
           "name": "Stanford Cardinal",
           "abbr": "STAN",
-          "elo": 1524.2,
-          "games": 4,
+          "elo": 1544.4,
+          "games": 3,
           "prior_games": 12
         },
         {
           "team_id": "265",
           "name": "Washington State Cougars",
           "abbr": "WSU",
-          "elo": 1523.8,
-          "games": 4,
+          "elo": 1542.6,
+          "games": 3,
           "prior_games": 13
+        },
+        {
+          "team_id": "2449",
+          "name": "North Dakota State Bison",
+          "abbr": "NDSU",
+          "elo": 1540.1,
+          "games": 4,
+          "prior_games": 0
+        },
+        {
+          "team_id": "338",
+          "name": "Kennesaw State Owls",
+          "abbr": "KENN",
+          "elo": 1536.3,
+          "games": 5,
+          "prior_games": 14
         },
         {
           "team_id": "9",
           "name": "Arizona State Sun Devils",
           "abbr": "ASU",
-          "elo": 1523.7,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "2084",
-          "name": "Buffalo Bulls",
-          "abbr": "BUFF",
-          "elo": 1523.5,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "245",
-          "name": "Texas A&M Aggies",
-          "abbr": "TA&M",
-          "elo": 1521.8,
+          "elo": 1535.7,
           "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "195",
-          "name": "Ohio Bobcats",
-          "abbr": "OHIO",
-          "elo": 1518.1,
+          "team_id": "202",
+          "name": "Tulsa Golden Hurricane",
+          "abbr": "TLSA",
+          "elo": 1534.8,
+          "games": 5,
+          "prior_games": 12
+        },
+        {
+          "team_id": "2348",
+          "name": "Louisiana Tech Bulldogs",
+          "abbr": "LT",
+          "elo": 1527.4,
+          "games": 5,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2335",
+          "name": "Liberty Flames",
+          "abbr": "LIB",
+          "elo": 1526.2,
+          "games": 5,
+          "prior_games": 12
+        },
+        {
+          "team_id": "151",
+          "name": "East Carolina Pirates",
+          "abbr": "ECU",
+          "elo": 1525.5,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "130",
+          "name": "Michigan Wolverines",
+          "abbr": "MICH",
+          "elo": 1524.9,
           "games": 4,
           "prior_games": 13
         },
@@ -4715,129 +4780,153 @@
           "team_id": "309",
           "name": "Louisiana Ragin' Cajuns",
           "abbr": "UL",
-          "elo": 1516.9,
+          "elo": 1521.3,
           "games": 3,
           "prior_games": 12
         },
         {
-          "team_id": "26",
-          "name": "UCLA Bruins",
-          "abbr": "UCLA",
-          "elo": 1511.5,
-          "games": 6,
-          "prior_games": 12
+          "team_id": "245",
+          "name": "Texas A&M Aggies",
+          "abbr": "TA&M",
+          "elo": 1520.5,
+          "games": 4,
+          "prior_games": 13
         },
         {
           "team_id": "153",
           "name": "North Carolina Tar Heels",
           "abbr": "UNC",
-          "elo": 1509.5,
-          "games": 5,
+          "elo": 1519.8,
+          "games": 4,
           "prior_games": 12
+        },
+        {
+          "team_id": "195",
+          "name": "Ohio Bobcats",
+          "abbr": "OHIO",
+          "elo": 1518.2,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "21",
+          "name": "San Diego State Aztecs",
+          "abbr": "SDSU",
+          "elo": 1514.7,
+          "games": 4,
+          "prior_games": 13
         },
         {
           "team_id": "66",
           "name": "Iowa State Cyclones",
           "abbr": "ISU",
-          "elo": 1509.1,
-          "games": 5,
+          "elo": 1513.9,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "77",
           "name": "Northwestern Wildcats",
           "abbr": "NU",
-          "elo": 1504.4,
-          "games": 5,
+          "elo": 1508.5,
+          "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "2005",
-          "name": "Air Force Falcons",
-          "abbr": "AFA",
-          "elo": 1503.0,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "2579",
-          "name": "South Carolina Gamecocks",
-          "abbr": "SC",
-          "elo": 1499.5,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "58",
-          "name": "South Florida Bulls",
-          "abbr": "USF",
-          "elo": 1494.6,
-          "games": 5,
+          "team_id": "295",
+          "name": "Old Dominion Monarchs",
+          "abbr": "ODU",
+          "elo": 1504.2,
+          "games": 3,
           "prior_games": 13
         },
         {
           "team_id": "59",
           "name": "Georgia Tech Yellow Jackets",
           "abbr": "GT",
-          "elo": 1492.6,
-          "games": 5,
+          "elo": 1502.5,
+          "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "38",
-          "name": "Colorado Buffaloes",
-          "abbr": "COLO",
-          "elo": 1489.2,
-          "games": 5,
+          "team_id": "2305",
+          "name": "Kansas Jayhawks",
+          "abbr": "KU",
+          "elo": 1484.1,
+          "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "202",
-          "name": "Tulsa Golden Hurricane",
-          "abbr": "TLSA",
-          "elo": 1488.4,
+          "team_id": "2084",
+          "name": "Buffalo Bulls",
+          "abbr": "BUFF",
+          "elo": 1483.6,
+          "games": 6,
+          "prior_games": 12
+        },
+        {
+          "team_id": "235",
+          "name": "Memphis Tigers",
+          "abbr": "MEM",
+          "elo": 1479.2,
+          "games": 3,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2005",
+          "name": "Air Force Falcons",
+          "abbr": "AFA",
+          "elo": 1479.1,
           "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "26",
+          "name": "UCLA Bruins",
+          "abbr": "UCLA",
+          "elo": 1479.1,
+          "games": 5,
           "prior_games": 12
         },
         {
           "team_id": "356",
           "name": "Illinois Fighting Illini",
           "abbr": "ILL",
-          "elo": 1487.5,
-          "games": 5,
+          "elo": 1477.7,
+          "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "152",
-          "name": "NC State Wolfpack",
-          "abbr": "NCSU",
-          "elo": 1482.7,
-          "games": 5,
+          "team_id": "58",
+          "name": "South Florida Bulls",
+          "abbr": "USF",
+          "elo": 1477.7,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "127",
           "name": "Michigan State Spartans",
           "abbr": "MSU",
-          "elo": 1476.8,
+          "elo": 1474.5,
           "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "2305",
-          "name": "Kansas Jayhawks",
-          "abbr": "KU",
-          "elo": 1475.0,
-          "games": 5,
+          "team_id": "38",
+          "name": "Colorado Buffaloes",
+          "abbr": "COLO",
+          "elo": 1473.4,
+          "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "2572",
-          "name": "Southern Miss Golden Eagles",
-          "abbr": "USM",
-          "elo": 1474.6,
+          "team_id": "152",
+          "name": "NC State Wolfpack",
+          "abbr": "NCSU",
+          "elo": 1472.4,
           "games": 4,
-          "prior_games": 12
+          "prior_games": 13
         },
         {
           "team_id": "2117",
@@ -4848,82 +4937,90 @@
           "prior_games": 13
         },
         {
-          "team_id": "276",
-          "name": "Marshall Thundering Herd",
-          "abbr": "MRSH",
-          "elo": 1469.1,
-          "games": 5,
+          "team_id": "197",
+          "name": "Oklahoma State Cowboys",
+          "abbr": "OKST",
+          "elo": 1467.9,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "2655",
           "name": "Tulane Green Wave",
           "abbr": "TULN",
-          "elo": 1468.6,
+          "elo": 1465.7,
           "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "328",
-          "name": "Utah State Aggies",
-          "abbr": "USU",
-          "elo": 1465.9,
-          "games": 5,
+          "team_id": "62",
+          "name": "Hawai'i Rainbow Warriors",
+          "abbr": "HAW",
+          "elo": 1463.1,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "239",
           "name": "Baylor Bears",
           "abbr": "BAY",
-          "elo": 1465.2,
+          "elo": 1461.3,
           "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "62",
-          "name": "Hawai'i Rainbow Warriors",
-          "abbr": "HAW",
-          "elo": 1461.0,
-          "games": 4,
-          "prior_games": 13
-        },
-        {
-          "team_id": "197",
-          "name": "Oklahoma State Cowboys",
-          "abbr": "OKST",
-          "elo": 1460.7,
-          "games": 5,
+          "team_id": "2572",
+          "name": "Southern Miss Golden Eagles",
+          "abbr": "USM",
+          "elo": 1456.3,
+          "games": 3,
           "prior_games": 12
-        },
-        {
-          "team_id": "295",
-          "name": "Old Dominion Monarchs",
-          "abbr": "ODU",
-          "elo": 1456.6,
-          "games": 4,
-          "prior_games": 13
         },
         {
           "team_id": "135",
           "name": "Minnesota Golden Gophers",
           "abbr": "MINN",
-          "elo": 1453.0,
-          "games": 5,
+          "elo": 1455.5,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2579",
+          "name": "South Carolina Gamecocks",
+          "abbr": "SC",
+          "elo": 1450.9,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "328",
+          "name": "Utah State Aggies",
+          "abbr": "USU",
+          "elo": 1450.6,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "25",
+          "name": "California Golden Bears",
+          "abbr": "CAL",
+          "elo": 1441.0,
+          "games": 3,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2132",
+          "name": "Cincinnati Bearcats",
+          "abbr": "CIN",
+          "elo": 1439.5,
+          "games": 4,
           "prior_games": 13
         },
         {
           "team_id": "2116",
           "name": "UCF Knights",
           "abbr": "UCF",
-          "elo": 1438.7,
-          "games": 4,
-          "prior_games": 12
-        },
-        {
-          "team_id": "96",
-          "name": "Kentucky Wildcats",
-          "abbr": "UK",
-          "elo": 1434.9,
+          "elo": 1436.8,
           "games": 4,
           "prior_games": 12
         },
@@ -4931,47 +5028,95 @@
           "team_id": "48",
           "name": "Delaware Blue Hens",
           "abbr": "DEL",
-          "elo": 1430.4,
+          "elo": 1435.3,
           "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "221",
-          "name": "Pittsburgh Panthers",
-          "abbr": "PITT",
-          "elo": 1430.3,
+          "team_id": "96",
+          "name": "Kentucky Wildcats",
+          "abbr": "UK",
+          "elo": 1433.9,
           "games": 4,
-          "prior_games": 13
-        },
-        {
-          "team_id": "2132",
-          "name": "Cincinnati Bearcats",
-          "abbr": "CIN",
-          "elo": 1427.2,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "25",
-          "name": "California Golden Bears",
-          "abbr": "CAL",
-          "elo": 1423.5,
-          "games": 4,
-          "prior_games": 13
+          "prior_games": 12
         },
         {
           "team_id": "120",
           "name": "Maryland Terrapins",
           "abbr": "MD",
-          "elo": 1415.0,
-          "games": 5,
+          "elo": 1423.3,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "276",
+          "name": "Marshall Thundering Herd",
+          "abbr": "MRSH",
+          "elo": 1421.4,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "2229",
+          "name": "Florida International Panthers",
+          "abbr": "FIU",
+          "elo": 1420.0,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "8",
+          "name": "Arkansas Razorbacks",
+          "abbr": "ARK",
+          "elo": 1417.2,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "204",
+          "name": "Oregon State Beavers",
+          "abbr": "ORST",
+          "elo": 1415.6,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "2440",
+          "name": "Nevada Wolf Pack",
+          "abbr": "NEV",
+          "elo": 1411.5,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "2032",
           "name": "Arkansas State Red Wolves",
           "abbr": "ARST",
-          "elo": 1412.5,
+          "elo": 1411.0,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "221",
+          "name": "Pittsburgh Panthers",
+          "abbr": "PITT",
+          "elo": 1409.8,
+          "games": 3,
+          "prior_games": 13
+        },
+        {
+          "team_id": "52",
+          "name": "Florida State Seminoles",
+          "abbr": "FSU",
+          "elo": 1409.4,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "5",
+          "name": "UAB Blazers",
+          "abbr": "UAB",
+          "elo": 1406.4,
           "games": 4,
           "prior_games": 12
         },
@@ -4979,71 +5124,15 @@
           "team_id": "98",
           "name": "Western Kentucky Hilltoppers",
           "abbr": "WKU",
-          "elo": 1411.3,
+          "elo": 1402.6,
           "games": 4,
           "prior_games": 13
-        },
-        {
-          "team_id": "204",
-          "name": "Oregon State Beavers",
-          "abbr": "ORST",
-          "elo": 1411.3,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "8",
-          "name": "Arkansas Razorbacks",
-          "abbr": "ARK",
-          "elo": 1406.7,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "52",
-          "name": "Florida State Seminoles",
-          "abbr": "FSU",
-          "elo": 1394.8,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "5",
-          "name": "UAB Blazers",
-          "abbr": "UAB",
-          "elo": 1393.8,
-          "games": 5,
-          "prior_games": 12
         },
         {
           "team_id": "2751",
           "name": "Wyoming Cowboys",
           "abbr": "WYO",
-          "elo": 1393.4,
-          "games": 4,
-          "prior_games": 12
-        },
-        {
-          "team_id": "278",
-          "name": "Fresno State Bulldogs",
-          "abbr": "FRES",
-          "elo": 1392.0,
-          "games": 5,
-          "prior_games": 13
-        },
-        {
-          "team_id": "2440",
-          "name": "Nevada Wolf Pack",
-          "abbr": "NEV",
-          "elo": 1391.7,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "2393",
-          "name": "Middle Tennessee Blue Raiders",
-          "abbr": "MTSU",
-          "elo": 1388.0,
+          "elo": 1397.7,
           "games": 4,
           "prior_games": 12
         },
@@ -5051,47 +5140,23 @@
           "team_id": "103",
           "name": "Boston College Eagles",
           "abbr": "BC",
-          "elo": 1380.4,
-          "games": 5,
+          "elo": 1390.5,
+          "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "324",
-          "name": "Coastal Carolina Chanticleers",
-          "abbr": "CCU",
-          "elo": 1377.7,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "2229",
-          "name": "Florida International Panthers",
-          "abbr": "FIU",
-          "elo": 1375.5,
-          "games": 5,
+          "team_id": "278",
+          "name": "Fresno State Bulldogs",
+          "abbr": "FRES",
+          "elo": 1384.3,
+          "games": 4,
           "prior_games": 13
         },
         {
-          "team_id": "16",
-          "name": "Sacramento State Hornets",
-          "abbr": "SAC",
-          "elo": 1372.1,
-          "games": 3,
-          "prior_games": 1
-        },
-        {
-          "team_id": "183",
-          "name": "Syracuse Orange",
-          "abbr": "SYR",
-          "elo": 1358.3,
-          "games": 5,
-          "prior_games": 12
-        },
-        {
-          "team_id": "277",
-          "name": "West Virginia Mountaineers",
-          "abbr": "WVU",
-          "elo": 1355.6,
+          "team_id": "2393",
+          "name": "Middle Tennessee Blue Raiders",
+          "abbr": "MTSU",
+          "elo": 1383.6,
           "games": 4,
           "prior_games": 12
         },
@@ -5099,39 +5164,63 @@
           "team_id": "2306",
           "name": "Kansas State Wildcats",
           "abbr": "KSU",
-          "elo": 1350.0,
-          "games": 5,
+          "elo": 1372.8,
+          "games": 4,
           "prior_games": 12
+        },
+        {
+          "team_id": "16",
+          "name": "Sacramento State Hornets",
+          "abbr": "SAC",
+          "elo": 1372.2,
+          "games": 3,
+          "prior_games": 1
         },
         {
           "team_id": "164",
           "name": "Rutgers Scarlet Knights",
           "abbr": "RUTG",
-          "elo": 1349.4,
-          "games": 5,
+          "elo": 1370.8,
+          "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "2623",
-          "name": "Missouri State Bears",
-          "abbr": "MOST",
-          "elo": 1345.0,
+          "team_id": "324",
+          "name": "Coastal Carolina Chanticleers",
+          "abbr": "CCU",
+          "elo": 1365.7,
           "games": 4,
-          "prior_games": 13
-        },
-        {
-          "team_id": "344",
-          "name": "Mississippi State Bulldogs",
-          "abbr": "MSST",
-          "elo": 1342.5,
-          "games": 5,
-          "prior_games": 13
+          "prior_games": 12
         },
         {
           "team_id": "2026",
           "name": "App State Mountaineers",
           "abbr": "APP",
-          "elo": 1341.0,
+          "elo": 1360.8,
+          "games": 3,
+          "prior_games": 13
+        },
+        {
+          "team_id": "277",
+          "name": "West Virginia Mountaineers",
+          "abbr": "WVU",
+          "elo": 1356.6,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "344",
+          "name": "Mississippi State Bulldogs",
+          "abbr": "MSST",
+          "elo": 1352.5,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
+          "team_id": "2623",
+          "name": "Missouri State Bears",
+          "abbr": "MOST",
+          "elo": 1341.1,
           "games": 4,
           "prior_games": 13
         },
@@ -5139,63 +5228,71 @@
           "team_id": "2199",
           "name": "Eastern Michigan Eagles",
           "abbr": "EMU",
-          "elo": 1334.9,
+          "elo": 1334.7,
           "games": 3,
+          "prior_games": 12
+        },
+        {
+          "team_id": "218",
+          "name": "Temple Owls",
+          "abbr": "TEM",
+          "elo": 1329.4,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "2653",
           "name": "Troy Trojans",
           "abbr": "TROY",
-          "elo": 1333.9,
+          "elo": 1329.4,
           "games": 3,
           "prior_games": 13
         },
         {
-          "team_id": "218",
-          "name": "Temple Owls",
-          "abbr": "TEM",
-          "elo": 1320.8,
-          "games": 5,
+          "team_id": "183",
+          "name": "Syracuse Orange",
+          "abbr": "SYR",
+          "elo": 1323.9,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "242",
           "name": "Rice Owls",
           "abbr": "RICE",
-          "elo": 1303.0,
+          "elo": 1312.1,
           "games": 4,
           "prior_games": 13
-        },
-        {
-          "team_id": "2006",
-          "name": "Akron Zips",
-          "abbr": "AKR",
-          "elo": 1296.7,
-          "games": 4,
-          "prior_games": 12
         },
         {
           "team_id": "2247",
           "name": "Georgia State Panthers",
           "abbr": "GAST",
-          "elo": 1289.1,
-          "games": 5,
+          "elo": 1310.2,
+          "games": 4,
           "prior_games": 11
-        },
-        {
-          "team_id": "23",
-          "name": "San Jos\u00e9 State Spartans",
-          "abbr": "SJSU",
-          "elo": 1287.0,
-          "games": 5,
-          "prior_games": 12
         },
         {
           "team_id": "259",
           "name": "Virginia Tech Hokies",
           "abbr": "VT",
-          "elo": 1286.2,
+          "elo": 1297.7,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "2006",
+          "name": "Akron Zips",
+          "abbr": "AKR",
+          "elo": 1295.6,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "23",
+          "name": "San Jos\u00e9 State Spartans",
+          "abbr": "SJSU",
+          "elo": 1292.6,
           "games": 4,
           "prior_games": 12
         },
@@ -5203,23 +5300,23 @@
           "team_id": "189",
           "name": "Bowling Green Falcons",
           "abbr": "BGSU",
-          "elo": 1283.4,
-          "games": 4,
+          "elo": 1291.6,
+          "games": 3,
           "prior_games": 12
         },
         {
           "team_id": "2509",
           "name": "Purdue Boilermakers",
           "abbr": "PUR",
-          "elo": 1256.1,
-          "games": 5,
+          "elo": 1266.3,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "2309",
           "name": "Kent State Golden Flashes",
           "abbr": "KENT",
-          "elo": 1256.0,
+          "elo": 1256.8,
           "games": 3,
           "prior_games": 12
         },
@@ -5227,24 +5324,24 @@
           "team_id": "2459",
           "name": "Northern Illinois Huskies",
           "abbr": "NIU",
-          "elo": 1240.5,
-          "games": 5,
+          "elo": 1254.5,
+          "games": 4,
           "prior_games": 12
         },
         {
           "team_id": "2433",
           "name": "UL Monroe Warhawks",
           "abbr": "ULM",
-          "elo": 1222.8,
-          "games": 5,
+          "elo": 1244.0,
+          "games": 4,
           "prior_games": 11
         },
         {
           "team_id": "36",
           "name": "Colorado State Rams",
           "abbr": "CSU",
-          "elo": 1213.9,
-          "games": 5,
+          "elo": 1230.3,
+          "games": 4,
           "prior_games": 12
         },
         {
@@ -5256,18 +5353,18 @@
           "prior_games": 12
         },
         {
-          "team_id": "166",
-          "name": "New Mexico State Aggies",
-          "abbr": "NMSU",
-          "elo": 1203.6,
+          "team_id": "2429",
+          "name": "Charlotte 49ers",
+          "abbr": "CLT",
+          "elo": 1203.2,
           "games": 4,
           "prior_games": 12
         },
         {
-          "team_id": "2429",
-          "name": "Charlotte 49ers",
-          "abbr": "CLT",
-          "elo": 1201.3,
+          "team_id": "166",
+          "name": "New Mexico State Aggies",
+          "abbr": "NMSU",
+          "elo": 1196.6,
           "games": 4,
           "prior_games": 12
         },
@@ -5275,15 +5372,7 @@
           "team_id": "2534",
           "name": "Sam Houston Bearkats",
           "abbr": "SHSU",
-          "elo": 1187.9,
-          "games": 4,
-          "prior_games": 12
-        },
-        {
-          "team_id": "113",
-          "name": "Massachusetts Minutemen",
-          "abbr": "MASS",
-          "elo": 1181.8,
+          "elo": 1191.9,
           "games": 4,
           "prior_games": 12
         },
@@ -5291,8 +5380,16 @@
           "team_id": "2638",
           "name": "UTEP Miners",
           "abbr": "UTEP",
-          "elo": 1176.4,
-          "games": 5,
+          "elo": 1189.2,
+          "games": 4,
+          "prior_games": 12
+        },
+        {
+          "team_id": "113",
+          "name": "Massachusetts Minutemen",
+          "abbr": "MASS",
+          "elo": 1182.4,
+          "games": 4,
           "prior_games": 12
         },
         {
@@ -5835,7 +5932,7 @@
           "team_id": "2747",
           "name": "Wofford Terriers",
           "abbr": "WOF",
-          "elo": 990.4,
+          "elo": 990.3,
           "games": 1,
           "prior_games": 1
         },
@@ -5862,6 +5959,14 @@
           "elo": 989.8,
           "games": 0,
           "prior_games": 1
+        },
+        {
+          "team_id": "2535",
+          "name": "Samford Bulldogs",
+          "abbr": "SAM",
+          "elo": 989.8,
+          "games": 1,
+          "prior_games": 2
         },
         {
           "team_id": "2241",
@@ -5894,14 +5999,6 @@
           "elo": 989.5,
           "games": 0,
           "prior_games": 1
-        },
-        {
-          "team_id": "2535",
-          "name": "Samford Bulldogs",
-          "abbr": "SAM",
-          "elo": 989.5,
-          "games": 1,
-          "prior_games": 2
         },
         {
           "team_id": "13",
@@ -6091,7 +6188,7 @@
           "team_id": "2635",
           "name": "Tennessee Tech Golden Eagles",
           "abbr": "TNTC",
-          "elo": 978.5,
+          "elo": 979.0,
           "games": 1,
           "prior_games": 1
         },
@@ -6115,7 +6212,7 @@
           "team_id": "2771",
           "name": "Merrimack Warriors",
           "abbr": "MRMK",
-          "elo": 972.1,
+          "elo": 970.9,
           "games": 1,
           "prior_games": 2
         },
@@ -6135,7 +6232,7 @@
         "prior_games_used": 4495,
         "history_seasons": "2021-2025",
         "top_division_teams": 150,
-        "completed_games": 322,
+        "completed_games": 278,
         "upcoming_games": 18,
         "rated_teams": 241,
         "elo": {
