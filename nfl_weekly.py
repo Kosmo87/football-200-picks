@@ -251,6 +251,10 @@ def results_text(week_rows: List[dict], season_rows: List[dict]) -> str:
     rc = [x for x in grade(_recheck_latest(w), _games()) if x["result"] is not None] if _games else []
     if rc:
         lines.append(f"Re-checked list (latest starters): {_wl(rc)}")
+    if _games:
+        ft = flips_text(flips_record(week_rows[0]["season"], w, _games(), load_log(), load_log(RECHECK)))
+        if ft:
+            lines.append(ft)
     sdone = [x for x in season_rows if x["result"] is not None]
     sfav = [x for x in sdone if "fav_won" in x]
     lines.append(f"Season: {_wl(sdone)} (market favorites {_wl(sfav, 'fav_won')})")
@@ -258,6 +262,63 @@ def results_text(week_rows: List[dict], season_rows: List[dict]) -> str:
 
 
 _games = None   # set by do_results so results_text can grade the re-check
+
+
+def _ml_pay(ml, won: bool, stake: float = 10.0) -> Optional[float]:
+    """Profit on `stake` at an American moneyline; None when the line is missing."""
+    try:
+        ml = float(ml)
+    except (TypeError, ValueError):
+        return None
+    if ml != ml or ml == 0:
+        return None
+    if not won:
+        return -stake
+    return stake * ml / 100 if ml > 0 else stake * 100 / -ml
+
+
+def flips_record(season: int, upto_week: int, games, thursday: List[dict],
+                 recheck_rows: List[dict]) -> Optional[dict]:
+    """Sunday flips graded, season to date: the re-checked pick vs the Thursday pick it replaced.
+
+    A flip = the last re-check row for a game names a different team than Thursday did.
+    Money is $10 a game at the closing moneyline (nflverse), for both sides of the comparison.
+    """
+    thu = {r["game_id"]: r for r in thursday if r["season"] == season}
+    last = {}
+    for r in recheck_rows:
+        if r.get("season") == season and r["week"] <= upto_week:
+            last[r["game_id"]] = r
+    by = {g.game_id: g for g in games.itertuples()}
+    out = {"n": 0, "w": 0, "l": 0, "flip_net": 0.0, "thu_net": 0.0, "week_w": 0, "week_l": 0}
+    for gid, r in last.items():
+        t = thu.get(gid)
+        g = by.get(gid)
+        if t is None or g is None or r["pick"] == t["pick"] or g.result != g.result or g.result == 0:
+            continue
+        winner = r["home"] if g.result > 0 else r["away"]
+        won = winner == r["pick"]
+        ml = lambda team: g.home_moneyline if team == r["home"] else g.away_moneyline  # noqa: E731
+        fp, tp = _ml_pay(ml(r["pick"]), won), _ml_pay(ml(t["pick"]), not won)
+        out["n"] += 1
+        out["w" if won else "l"] += 1
+        if r["week"] == upto_week:
+            out["week_w" if won else "week_l"] += 1
+        if fp is not None and tp is not None:
+            out["flip_net"] += fp
+            out["thu_net"] += tp
+    return out if out["n"] else None
+
+
+def flips_text(f: Optional[dict]) -> Optional[str]:
+    if not f:
+        return None
+    wk = f["week_w"] + f["week_l"]
+    head = (f"This week {f['week_w']}-{f['week_l']}. " if wk else "No flips this week. ")
+    return (f"Sunday flips: {head}Season {f['w']}-{f['l']} "
+            f"(the Thursday picks they replaced: {f['l']}-{f['w']}). "
+            f"$10 each at closing odds: flips ${f['flip_net']:+.2f}, "
+            f"keeping Thursday's picks ${f['thu_net']:+.2f}.")
 
 
 def _recheck_latest(week: int, path: Optional[str] = None) -> List[dict]:

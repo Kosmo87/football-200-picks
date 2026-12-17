@@ -141,6 +141,25 @@ def test_picks_text_calls_underdog_picks_leans():
     assert "leans" not in W.picks_text([_pick("a", "KC", 0.65)])
 
 
+def test_flips_record_grades_flips_against_thursday():
+    thu = [_pick("a", "NYJ", 0.4, week=10), _pick("b", "KC", 0.6, week=10),
+           _pick("c", "KC", 0.6, week=11), _pick("d", "KC", 0.6, week=11)]
+    rc = [dict(_pick("a", "KC", 0.6, week=10)),            # flip, KC wins
+          dict(_pick("b", "KC", 0.6, week=10)),            # same pick: not a flip
+          dict(_pick("c", "NYJ", 0.4, week=11)),           # flipped, later flipped back
+          dict(_pick("c", "KC", 0.6, week=11)),
+          dict(_pick("d", "NYJ", 0.4, week=11))]           # flip, KC wins: flip loses
+    g = _games([("a", 7.0), ("b", 3.0), ("c", 3.0), ("d", 3.0)])
+    g["home_moneyline"], g["away_moneyline"] = -200, 150
+    f = W.flips_record(2026, 11, g, thu, rc)
+    assert (f["n"], f["w"], f["l"], f["week_w"], f["week_l"]) == (2, 1, 1, 0, 1), f
+    assert abs(f["flip_net"] - (5.0 - 10.0)) < 1e-9 and abs(f["thu_net"] - (-10.0 + 5.0)) < 1e-9, f
+    t = W.flips_text(f)
+    assert t.startswith("Sunday flips: This week 0-1. Season 1-1"), t
+    assert W.flips_text(W.flips_record(2026, 11, g, thu, [])) is None
+    assert W._ml_pay(float("nan"), True) is None and W._ml_pay(150, True) == 15.0
+
+
 if __name__ == "__main__":
     fails = 0
     for name, fn in list(globals().items()):
