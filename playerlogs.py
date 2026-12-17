@@ -23,7 +23,7 @@ from typing import Dict, Iterable, List, Optional
 
 from archive import _player_lines
 from boxscores import SUMMARY
-from espn import fetch_scoreboard
+from espn import current_season_year, fetch_scoreboard
 from history_data import CACHE_DIR, load_season
 
 # Stats worth summing across a season. Everything else is a rate or a "longest",
@@ -70,16 +70,31 @@ def _explode(stats: Dict[str, str]) -> Dict[str, float]:
 
 
 def load_player_logs(league: str, season: int, refresh: bool = False) -> List[dict]:
+    """
+    A past season is fetched once and cached for good. The CURRENT season is
+    not finished, so its cache is only a head start: the game list is re-pulled
+    every call and only games missing from the cache are fetched. Treating it
+    like a past season froze it at week 1 (cached 2026-09-11), and props
+    grading then settled 20 of 221 player-games for three months.
+    """
     path = os.path.join(CACHE_DIR, f"players_{league}_{season}.json")
+    cached: List[dict] = []
     if not refresh and os.path.exists(path):
         try:
             with open(path) as f:
-                return json.load(f)
+                cached = json.load(f)
         except (OSError, ValueError):
-            pass
+            cached = []
+        if cached and season != current_season_year():
+            return cached
 
-    games = load_season(league, season)
-    print(f"  fetching player logs: {league} {season}, {len(games)} games…", flush=True)
+    live = season == current_season_year()
+    games = load_season(league, season, refresh=live or refresh)
+    have = {r["event_id"] for r in cached}
+    games = [g for g in games if g.event_id not in have]
+    if not games:
+        return cached
+    print(f"  fetching player logs: {league} {season}, {len(games)} new games…", flush=True)
 
     def one(g):
         try:
@@ -99,7 +114,7 @@ def load_player_logs(league: str, season: int, refresh: bool = False) -> List[di
             })
         return rows
 
-    rows: List[dict] = []
+    rows: List[dict] = list(cached)
     with futures.ThreadPoolExecutor(max_workers=10) as ex:
         for i, res in enumerate(ex.map(one, games), 1):
             rows.extend(res)

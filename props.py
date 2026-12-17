@@ -214,9 +214,15 @@ def close(league: str = "NFL") -> int:
 
 def _norm_name(s: str) -> str:
     """Fold a name for comparison: case, punctuation and suffixes all go."""
-    s = re.sub(r"[^a-z ]", " ", str(s).lower())
+    s = re.sub(r"[.'’]", "", str(s).lower())    # C.J. -> cj, not "c j"
+    s = re.sub(r"[^a-z ]", " ", s)
     s = re.sub(r"\b(jr|sr|ii|iii|iv|v)\b", " ", s)
     return " ".join(s.split())
+
+
+def _initial_last(name) -> str:
+    parts = _norm_name(name).split()
+    return f"{parts[0][0]} {parts[-1]}" if parts else ""
 
 
 def _player_from_odd_id(entity: str) -> str:
@@ -245,6 +251,10 @@ def grade(league: str = "NFL") -> int:
     # rather than event_id because the two feeds do not share game ids, and a
     # quarterback plays at most once a day.
     by_key: Dict[str, float] = {}
+    # Fallback for first-name spellings the two feeds disagree on (SGO
+    # CAMERON_WARD vs ESPN "Cam Ward"): first initial + surname + day, used only
+    # when exactly one passer that day fits.
+    short: Dict[str, List[float]] = {}
     for l in logs:
         if l.get("category") != "passing":
             continue
@@ -253,12 +263,16 @@ def grade(league: str = "NFL") -> int:
             continue
         day = str(l.get("date", ""))[:10]
         by_key[f"{_norm_name(l.get('player'))}|{day}"] = float(tds)
+        short.setdefault(_initial_last(l.get("player")) + "|" + day, []).append(float(tds))
 
     graded = 0
     for r in open_rows:
         day = str(r.get("starts_at") or "")[:10]
         key = f"{_player_from_odd_id(r.get('player_id'))}|{day}"
         actual = by_key.get(key)
+        if actual is None:
+            hit = short.get(_initial_last(_player_from_odd_id(r.get("player_id"))) + "|" + day, [])
+            actual = hit[0] if len(hit) == 1 else None
         if actual is None:
             continue
         r["actual_tds"] = actual
