@@ -19229,14 +19229,14 @@
       "logged_at": "2026-12-13T08:42:28+00:00",
       "open_odds": 370,
       "open_implied": 0.20422,
-      "close_odds": 370,
-      "close_implied": 0.20422,
+      "close_odds": 470,
+      "close_implied": 0.16835,
       "model_prob": 0.60307,
       "edge_pp": 39.884983,
       "sample": 4.0,
       "status": "open",
       "result": null,
-      "clv_pp": 0.0,
+      "clv_pp": -3.59,
       "graded_at": null
     },
     {
@@ -19277,14 +19277,14 @@
       "logged_at": "2026-12-13T08:42:28+00:00",
       "open_odds": -185,
       "open_implied": 0.62247,
-      "close_odds": -185,
-      "close_implied": 0.62247,
+      "close_odds": -166,
+      "close_implied": 0.59964,
       "model_prob": 0.7867,
       "edge_pp": 16.423618,
       "sample": 4.0,
       "status": "open",
       "result": null,
-      "clv_pp": 0.0,
+      "clv_pp": -2.28,
       "graded_at": null
     },
     {
@@ -19662,10 +19662,15 @@
       "model_prob": 0.49896,
       "edge_pp": 12.640188,
       "sample": 20.0,
-      "status": "open",
-      "result": null,
+      "status": "lost",
+      "result": {
+        "home_abbr": "ARI",
+        "away_abbr": "NYJ",
+        "home_score": 14,
+        "away_score": 35
+      },
       "clv_pp": -3.28,
-      "graded_at": null
+      "graded_at": "2026-12-21T02:13:52+00:00"
     },
     {
       "id": "NFL:401873137:7",
@@ -19686,10 +19691,15 @@
       "model_prob": 0.78699,
       "edge_pp": 6.244357,
       "sample": 20.0,
-      "status": "open",
-      "result": null,
+      "status": "won",
+      "result": {
+        "home_abbr": "LV",
+        "away_abbr": "DEN",
+        "home_score": 30,
+        "away_score": 31
+      },
       "clv_pp": -0.24,
-      "graded_at": null
+      "graded_at": "2026-12-21T02:13:52+00:00"
     },
     {
       "id": "NFL:401873136:14",
@@ -19710,10 +19720,15 @@
       "model_prob": 0.742,
       "edge_pp": 8.631616,
       "sample": 20.0,
-      "status": "open",
-      "result": null,
+      "status": "won",
+      "result": {
+        "home_abbr": "LAR",
+        "away_abbr": "DAL",
+        "home_score": 30,
+        "away_score": 23
+      },
       "clv_pp": -0.15,
-      "graded_at": null
+      "graded_at": "2026-12-21T02:13:52+00:00"
     },
     {
       "id": "NFL:401873138:8",
@@ -19754,7 +19769,7 @@
       "open_odds": 449,
       "open_implied": 0.17492,
       "close_odds": 441,
-      "close_implied": 0.17775,
+      "close_implied": 0.17771,
       "model_prob": 0.39351,
       "edge_pp": 21.858764,
       "sample": 20.0,
@@ -19806,33 +19821,33 @@
       "logged_at": "2026-12-18T02:27:17+00:00",
       "open_odds": 140,
       "open_implied": 0.40036,
-      "close_odds": 140,
-      "close_implied": 0.40036,
+      "close_odds": 145,
+      "close_implied": 0.39076,
       "model_prob": 0.57183,
       "edge_pp": 17.147127,
       "sample": 8.0,
       "status": "open",
       "result": null,
-      "clv_pp": 0.0,
+      "clv_pp": -0.96,
       "graded_at": null
     }
   ],
   "summary": {
-    "open": 33,
-    "won": 300,
-    "lost": 354,
+    "open": 30,
+    "won": 302,
+    "lost": 355,
     "pushed": 2,
-    "units": -11.66,
+    "units": -11.87,
     "roi_pct": -1.8,
-    "win_pct": 45.9,
+    "win_pct": 46.0,
     "avg_clv_pp": -0.08,
-    "beat_close_pct": 39.3,
+    "beat_close_pct": 39.2,
     "by_league": {
       "NFL": {
-        "won": 69,
-        "lost": 73,
-        "units": 15.48,
-        "roi_pct": 10.9
+        "won": 71,
+        "lost": 74,
+        "units": 15.27,
+        "roi_pct": 10.5
       },
       "NCAAF": {
         "won": 231,
@@ -19842,5 +19857,5 @@
       }
     }
   },
-  "updated_at": "2026-12-20T22:29:43+00:00"
+  "updated_at": "2026-12-21T02:13:52+00:00"
 }
