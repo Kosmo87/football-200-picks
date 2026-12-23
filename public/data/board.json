@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:27:47+00:00",
+  "generated_at": "2026-12-23T10:14:24+00:00",
   "season": 2026,
   "leagues": {
     "NFL": {
@@ -12,7 +12,7 @@
           "kickoff": "2026-12-25T01:15Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 7.0,
           "spread_details": "HOU -7",
           "total": 36.5,
@@ -22,7 +22,7 @@
             "abbr": "PHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
             "elo": 1320.3,
-            "moneyline": 291
+            "moneyline": 290
           },
           "away": {
             "id": "34",
@@ -30,7 +30,7 @@
             "abbr": "HOU",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
             "elo": 1477.0,
-            "moneyline": -364
+            "moneyline": -363
           },
           "legs": [
             {
@@ -38,10 +38,10 @@
               "team_id": "34",
               "team_name": "Houston Texans",
               "team_abbr": "HOU",
-              "odds": -364,
+              "odds": -363,
               "model_prob": 0.66824,
-              "implied_prob": 0.75414,
-              "edge_pp": -8.589643,
+              "implied_prob": 0.75355,
+              "edge_pp": -8.53111,
               "fair_odds": -201,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -57,10 +57,10 @@
               "team_id": "21",
               "team_name": "Philadelphia Eagles",
               "team_abbr": "PHI",
-              "odds": 291,
+              "odds": 290,
               "model_prob": 0.33176,
-              "implied_prob": 0.24586,
-              "edge_pp": 8.589643,
+              "implied_prob": 0.24645,
+              "edge_pp": 8.53111,
               "fair_odds": 201,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -111,14 +111,35 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Lincoln Financial Field",
+              "city": "Philadelphia",
+              "state": "PA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 56.8,
+              "wind_mph": 8.4,
+              "gust_mph": 21.5,
+              "precip_pct": 100,
+              "snow_in": 0.0
+            },
             "flags": [
               {
                 "kind": "qb_out",
                 "severity": "high",
                 "side": "home",
                 "text": "PHI quarterback out: Joe Milton III (Ankle). The ratings are built from final scores and do not know this; the price does."
+              },
+              {
+                "kind": "wind",
+                "severity": "high",
+                "text": "Wind 8 mph, gusting 22 \u2014 kicking and the deep ball suffer"
+              },
+              {
+                "kind": "rain",
+                "severity": "low",
+                "text": "100% chance of rain"
               }
             ]
           }
@@ -130,17 +151,17 @@
           "kickoff": "2026-12-25T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.5,
           "spread_details": "CHI -3.5",
-          "total": 48.5,
+          "total": 47.5,
           "home": {
             "id": "3",
             "name": "Chicago Bears",
             "abbr": "CHI",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
             "elo": 1679.3,
-            "moneyline": -184
+            "moneyline": -178
           },
           "away": {
             "id": "9",
@@ -148,7 +169,7 @@
             "abbr": "GB",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
             "elo": 1546.8,
-            "moneyline": 154
+            "moneyline": 150
           },
           "legs": [
             {
@@ -156,10 +177,10 @@
               "team_id": "9",
               "team_name": "Green Bay Packers",
               "team_abbr": "GB",
-              "odds": 154,
+              "odds": 150,
               "model_prob": 0.27606,
-              "implied_prob": 0.37798,
-              "edge_pp": -10.192573,
+              "implied_prob": 0.38451,
+              "edge_pp": -10.845346,
               "fair_odds": 262,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -173,10 +194,10 @@
               "team_id": "3",
               "team_name": "Chicago Bears",
               "team_abbr": "CHI",
-              "odds": -184,
+              "odds": -178,
               "model_prob": 0.72394,
-              "implied_prob": 0.62202,
-              "edge_pp": 10.192573,
+              "implied_prob": 0.61549,
+              "edge_pp": 10.845346,
               "fair_odds": -262,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -190,7 +211,7 @@
             "injuries": {
               "home": {
                 "count": 2,
-                "long_term": 3,
+                "long_term": 2,
                 "qb_out": 0,
                 "qbs": [],
                 "players": [
@@ -230,9 +251,26 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
-            "flags": []
+            "venue": {
+              "venue": "Soldier Field",
+              "city": "Chicago",
+              "state": "IL",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 32.4,
+              "wind_mph": 14.0,
+              "gust_mph": 28.6,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "high",
+                "text": "Wind 14 mph, gusting 29 \u2014 kicking and the deep ball suffer"
+              }
+            ]
           }
         },
         {
@@ -242,7 +280,7 @@
           "kickoff": "2026-12-25T21:30Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.0,
           "spread_details": "BUF -3",
           "total": 52.5,
@@ -252,7 +290,7 @@
             "abbr": "DEN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
             "elo": 1619.4,
-            "moneyline": 151
+            "moneyline": 147
           },
           "away": {
             "id": "2",
@@ -260,7 +298,7 @@
             "abbr": "BUF",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
             "elo": 1734.6,
-            "moneyline": -180
+            "moneyline": -175
           },
           "legs": [
             {
@@ -268,10 +306,10 @@
               "team_id": "2",
               "team_name": "Buffalo Bills",
               "team_abbr": "BUF",
-              "odds": -180,
+              "odds": -175,
               "model_prob": 0.61336,
-              "implied_prob": 0.61738,
-              "edge_pp": -0.401773,
+              "implied_prob": 0.61117,
+              "edge_pp": 0.219405,
               "fair_odds": -159,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -285,10 +323,10 @@
               "team_id": "7",
               "team_name": "Denver Broncos",
               "team_abbr": "DEN",
-              "odds": 151,
+              "odds": 147,
               "model_prob": 0.38664,
-              "implied_prob": 0.38262,
-              "edge_pp": 0.401773,
+              "implied_prob": 0.38883,
+              "edge_pp": -0.219405,
               "fair_odds": 159,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -319,8 +357,19 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Empower Field at Mile High",
+              "city": "Denver",
+              "state": "CO",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 47.7,
+              "wind_mph": 4.6,
+              "gust_mph": 6.5,
+              "precip_pct": 1,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -331,7 +380,7 @@
           "kickoff": "2026-12-26T01:15Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.5,
           "spread_details": "SEA -3.5",
           "total": 40.5,
@@ -416,9 +465,26 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
-            "flags": []
+            "venue": {
+              "venue": "Lumen Field",
+              "city": "Seattle",
+              "state": "WA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 43.8,
+              "wind_mph": 11.2,
+              "gust_mph": 18.8,
+              "precip_pct": 15,
+              "snow_in": 0.0
+            },
+            "flags": [
+              {
+                "kind": "wind",
+                "severity": "low",
+                "text": "Breezy: 11 mph, gusting 19"
+              }
+            ]
           }
         },
         {
@@ -428,7 +494,7 @@
           "kickoff": "2026-12-26T21:30Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 7.0,
           "spread_details": "CIN -7",
           "total": 53.5,
@@ -438,7 +504,7 @@
             "abbr": "IND",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
             "elo": 1362.7,
-            "moneyline": 266
+            "moneyline": 262
           },
           "away": {
             "id": "4",
@@ -446,7 +512,7 @@
             "abbr": "CIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
             "elo": 1562.2,
-            "moneyline": -329
+            "moneyline": -324
           },
           "legs": [
             {
@@ -454,10 +520,10 @@
               "team_id": "4",
               "team_name": "Cincinnati Bengals",
               "team_abbr": "CIN",
-              "odds": -329,
+              "odds": -324,
               "model_prob": 0.72053,
-              "implied_prob": 0.73732,
-              "edge_pp": -1.678308,
+              "implied_prob": 0.73448,
+              "edge_pp": -1.394947,
               "fair_odds": -258,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -471,10 +537,10 @@
               "team_id": "11",
               "team_name": "Indianapolis Colts",
               "team_abbr": "IND",
-              "odds": 266,
+              "odds": 262,
               "model_prob": 0.27947,
-              "implied_prob": 0.26268,
-              "edge_pp": 1.678308,
+              "implied_prob": 0.26552,
+              "edge_pp": 1.394947,
               "fair_odds": 258,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -520,7 +586,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Lucas Oil Stadium",
+              "city": "Indianapolis",
+              "state": "IN",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -532,7 +603,7 @@
           "kickoff": "2026-12-27T01:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -7.0,
           "spread_details": "MIN -7",
           "total": 42.5,
@@ -550,7 +621,7 @@
             "abbr": "WSH",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
             "elo": 1447.7,
-            "moneyline": 259
+            "moneyline": 258
           },
           "legs": [
             {
@@ -558,10 +629,10 @@
               "team_id": "28",
               "team_name": "Washington Commanders",
               "team_abbr": "WSH",
-              "odds": 259,
+              "odds": 258,
               "model_prob": 0.24618,
-              "implied_prob": 0.26787,
-              "edge_pp": -2.168724,
+              "implied_prob": 0.26841,
+              "edge_pp": -2.223463,
               "fair_odds": 306,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -577,8 +648,8 @@
               "team_abbr": "MIN",
               "odds": -319,
               "model_prob": 0.75382,
-              "implied_prob": 0.73213,
-              "edge_pp": 2.168724,
+              "implied_prob": 0.73159,
+              "edge_pp": 2.223463,
               "fair_odds": -306,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -632,7 +703,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "U.S. Bank Stadium",
+              "city": "Minneapolis",
+              "state": "MN",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -644,7 +720,7 @@
           "kickoff": "2026-12-27T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.0,
           "spread_details": "TB -3",
           "total": 42.5,
@@ -654,7 +730,7 @@
             "abbr": "ATL",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
             "elo": 1387.5,
-            "moneyline": 125
+            "moneyline": 126
           },
           "away": {
             "id": "27",
@@ -662,7 +738,7 @@
             "abbr": "TB",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
             "elo": 1420.5,
-            "moneyline": -148
+            "moneyline": -149
           },
           "legs": [
             {
@@ -670,10 +746,10 @@
               "team_id": "27",
               "team_name": "Tampa Bay Buccaneers",
               "team_abbr": "TB",
-              "odds": -148,
+              "odds": -149,
               "model_prob": 0.49711,
-              "implied_prob": 0.57315,
-              "edge_pp": -7.603935,
+              "implied_prob": 0.5749,
+              "edge_pp": -7.778632,
               "fair_odds": 101,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -687,10 +763,10 @@
               "team_id": "1",
               "team_name": "Atlanta Falcons",
               "team_abbr": "ATL",
-              "odds": 125,
+              "odds": 126,
               "model_prob": 0.50289,
-              "implied_prob": 0.42685,
-              "edge_pp": 7.603935,
+              "implied_prob": 0.4251,
+              "edge_pp": 7.778632,
               "fair_odds": -101,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -729,7 +805,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Mercedes-Benz Stadium",
+              "city": "Atlanta",
+              "state": "GA",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -741,7 +822,7 @@
           "kickoff": "2026-12-27T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 4.5,
           "spread_details": "LAC -4.5",
           "total": 41.5,
@@ -751,7 +832,7 @@
             "abbr": "MIA",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
             "elo": 1263.9,
-            "moneyline": 175
+            "moneyline": 167
           },
           "away": {
             "id": "24",
@@ -759,7 +840,7 @@
             "abbr": "LAC",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
             "elo": 1357.3,
-            "moneyline": -209
+            "moneyline": -199
           },
           "legs": [
             {
@@ -767,10 +848,10 @@
               "team_id": "24",
               "team_name": "Los Angeles Chargers",
               "team_abbr": "LAC",
-              "odds": -209,
+              "odds": -199,
               "model_prob": 0.58322,
-              "implied_prob": 0.65035,
-              "edge_pp": -6.713831,
+              "implied_prob": 0.6399,
+              "edge_pp": -5.668691,
               "fair_odds": -140,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -784,10 +865,10 @@
               "team_id": "15",
               "team_name": "Miami Dolphins",
               "team_abbr": "MIA",
-              "odds": 175,
+              "odds": 167,
               "model_prob": 0.41678,
-              "implied_prob": 0.34965,
-              "edge_pp": 6.713831,
+              "implied_prob": 0.3601,
+              "edge_pp": 5.668691,
               "fair_odds": 140,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -833,8 +914,19 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Hard Rock Stadium",
+              "city": "Miami Gardens",
+              "state": "FL",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 83.1,
+              "wind_mph": 8.1,
+              "gust_mph": 11.0,
+              "precip_pct": 42,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -845,9 +937,9 @@
           "kickoff": "2026-12-27T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
-          "spread": -6.5,
-          "spread_details": "NO -6.5",
+          "provider": "Draft Kings",
+          "spread": -6.0,
+          "spread_details": "NO -6",
           "total": 44.5,
           "home": {
             "id": "18",
@@ -855,7 +947,7 @@
             "abbr": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
             "elo": 1395.7,
-            "moneyline": -278
+            "moneyline": -274
           },
           "away": {
             "id": "22",
@@ -863,7 +955,7 @@
             "abbr": "ARI",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
             "elo": 1299.4,
-            "moneyline": 228
+            "moneyline": 225
           },
           "legs": [
             {
@@ -871,10 +963,10 @@
               "team_id": "22",
               "team_name": "Arizona Cardinals",
               "team_abbr": "ARI",
-              "odds": 228,
+              "odds": 225,
               "model_prob": 0.31963,
-              "implied_prob": 0.29306,
-              "edge_pp": 2.656818,
+              "implied_prob": 0.29577,
+              "edge_pp": 2.38587,
               "fair_odds": 213,
               "sample": 21.0,
               "team_sample": 22.0,
@@ -890,10 +982,10 @@
               "team_id": "18",
               "team_name": "New Orleans Saints",
               "team_abbr": "NO",
-              "odds": -278,
+              "odds": -274,
               "model_prob": 0.68037,
-              "implied_prob": 0.70694,
-              "edge_pp": -2.656818,
+              "implied_prob": 0.70423,
+              "edge_pp": -2.38587,
               "fair_odds": -213,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -965,7 +1057,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Caesars Superdome",
+              "city": "New Orleans",
+              "state": "LA",
+              "indoor": true
+            },
             "weather": null,
             "flags": [
               {
@@ -984,7 +1081,7 @@
           "kickoff": "2026-12-27T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -1.5,
           "spread_details": "NYJ -1.5",
           "total": 40.5,
@@ -1062,8 +1159,8 @@
                 ]
               },
               "away": {
-                "count": 2,
-                "long_term": 3,
+                "count": 1,
+                "long_term": 2,
                 "qb_out": 1,
                 "qbs": [
                   "Drake Maye (Lower Leg)"
@@ -1075,13 +1172,6 @@
                     "status": "Out",
                     "detail": "Lower Leg",
                     "since": "2026-12-22T19:42Z"
-                  },
-                  {
-                    "player": "Harold Landry III",
-                    "position": "LB",
-                    "status": "Out",
-                    "detail": "Knee",
-                    "since": "2026-12-15T19:10Z"
                   }
                 ]
               },
@@ -1090,8 +1180,19 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "MetLife Stadium",
+              "city": "East Rutherford",
+              "state": "NJ",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 44.7,
+              "wind_mph": 4.7,
+              "gust_mph": 8.5,
+              "precip_pct": 2,
+              "snow_in": 0.0
+            },
             "flags": [
               {
                 "kind": "qb_out",
@@ -1109,7 +1210,7 @@
           "kickoff": "2026-12-27T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.0,
           "spread_details": "CAR -3",
           "total": 42.5,
@@ -1119,7 +1220,7 @@
             "abbr": "PIT",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
             "elo": 1551.6,
-            "moneyline": 128
+            "moneyline": 129
           },
           "away": {
             "id": "29",
@@ -1127,7 +1228,7 @@
             "abbr": "CAR",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
             "elo": 1555.3,
-            "moneyline": -151
+            "moneyline": -152
           },
           "legs": [
             {
@@ -1135,10 +1236,10 @@
               "team_id": "29",
               "team_name": "Carolina Panthers",
               "team_abbr": "CAR",
-              "odds": -151,
+              "odds": -152,
               "model_prob": 0.45508,
-              "implied_prob": 0.57835,
-              "edge_pp": -12.32705,
+              "implied_prob": 0.58006,
+              "edge_pp": -12.497681,
               "fair_odds": 120,
               "sample": 21.0,
               "team_sample": 22.0,
@@ -1154,10 +1255,10 @@
               "team_id": "23",
               "team_name": "Pittsburgh Steelers",
               "team_abbr": "PIT",
-              "odds": 128,
+              "odds": 129,
               "model_prob": 0.54492,
-              "implied_prob": 0.42165,
-              "edge_pp": 12.32705,
+              "implied_prob": 0.41994,
+              "edge_pp": 12.497681,
               "fair_odds": -120,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1222,8 +1323,19 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Acrisure Stadium",
+              "city": "Pittsburgh",
+              "state": "PA",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 40.8,
+              "wind_mph": 4.5,
+              "gust_mph": 4.9,
+              "precip_pct": 14,
+              "snow_in": 0.0
+            },
             "flags": [
               {
                 "kind": "qb_out",
@@ -1241,7 +1353,7 @@
           "kickoff": "2026-12-27T18:00Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.0,
           "spread_details": "BAL -3",
           "total": 40.5,
@@ -1259,7 +1371,7 @@
             "abbr": "CLE",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
             "elo": 1492.8,
-            "moneyline": 123
+            "moneyline": 124
           },
           "legs": [
             {
@@ -1267,10 +1379,10 @@
               "team_id": "5",
               "team_name": "Cleveland Browns",
               "team_abbr": "CLE",
-              "odds": 123,
+              "odds": 124,
               "model_prob": 0.54793,
-              "implied_prob": 0.43039,
-              "edge_pp": 11.754324,
+              "implied_prob": 0.42929,
+              "edge_pp": 11.863979,
               "fair_odds": -121,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1286,8 +1398,8 @@
               "team_abbr": "BAL",
               "odds": -146,
               "model_prob": 0.45207,
-              "implied_prob": 0.56961,
-              "edge_pp": -11.754324,
+              "implied_prob": 0.57071,
+              "edge_pp": -11.863979,
               "fair_odds": 121,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1326,8 +1438,19 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "M&T Bank Stadium",
+              "city": "Baltimore",
+              "state": "MD",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 46.7,
+              "wind_mph": 6.6,
+              "gust_mph": 10.7,
+              "precip_pct": 6,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -1338,7 +1461,7 @@
           "kickoff": "2026-12-27T21:05Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -2.5,
           "spread_details": "LV -2.5",
           "total": 51.5,
@@ -1348,7 +1471,7 @@
             "abbr": "LV",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
             "elo": 1350.9,
-            "moneyline": -150
+            "moneyline": -148
           },
           "away": {
             "id": "10",
@@ -1356,7 +1479,7 @@
             "abbr": "TEN",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
             "elo": 1347.5,
-            "moneyline": 127
+            "moneyline": 125
           },
           "legs": [
             {
@@ -1364,10 +1487,10 @@
               "team_id": "10",
               "team_name": "Tennessee Titans",
               "team_abbr": "TEN",
-              "odds": 127,
+              "odds": 125,
               "model_prob": 0.44486,
-              "implied_prob": 0.42337,
-              "edge_pp": 2.149379,
+              "implied_prob": 0.42685,
+              "edge_pp": 1.801356,
               "fair_odds": 125,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1381,10 +1504,10 @@
               "team_id": "13",
               "team_name": "Las Vegas Raiders",
               "team_abbr": "LV",
-              "odds": -150,
+              "odds": -148,
               "model_prob": 0.55514,
-              "implied_prob": 0.57663,
-              "edge_pp": -2.149379,
+              "implied_prob": 0.57315,
+              "edge_pp": -1.801356,
               "fair_odds": -125,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1415,7 +1538,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Allegiant Stadium",
+              "city": "Las Vegas",
+              "state": "NV",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1427,7 +1555,7 @@
           "kickoff": "2026-12-27T21:25Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.0,
           "spread_details": "SF -3",
           "total": 46.5,
@@ -1512,8 +1640,19 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
-            "weather": null,
+            "venue": {
+              "venue": "Arrowhead Stadium",
+              "city": "Kansas City",
+              "state": "MO",
+              "indoor": false
+            },
+            "weather": {
+              "temp_f": 45.1,
+              "wind_mph": 7.0,
+              "gust_mph": 11.2,
+              "precip_pct": 0,
+              "snow_in": 0.0
+            },
             "flags": []
           }
         },
@@ -1524,7 +1663,7 @@
           "kickoff": "2026-12-28T01:20Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.5,
           "spread_details": "JAX -3.5",
           "total": 54.5,
@@ -1542,7 +1681,7 @@
             "abbr": "JAX",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
             "elo": 1649.5,
-            "moneyline": -209
+            "moneyline": -210
           },
           "legs": [
             {
@@ -1550,10 +1689,10 @@
               "team_id": "30",
               "team_name": "Jacksonville Jaguars",
               "team_abbr": "JAX",
-              "odds": -209,
+              "odds": -210,
               "model_prob": 0.74331,
-              "implied_prob": 0.65035,
-              "edge_pp": 9.296121,
+              "implied_prob": 0.6507,
+              "edge_pp": 9.261059,
               "fair_odds": -290,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1569,8 +1708,8 @@
               "team_abbr": "DAL",
               "odds": 175,
               "model_prob": 0.25669,
-              "implied_prob": 0.34965,
-              "edge_pp": -9.296121,
+              "implied_prob": 0.3493,
+              "edge_pp": -9.261059,
               "fair_odds": 290,
               "sample": 21.0,
               "team_sample": 21.0,
@@ -1601,7 +1740,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "AT&T Stadium",
+              "city": "Arlington",
+              "state": "TX",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1613,7 +1757,7 @@
           "kickoff": "2026-12-29T01:15Z",
           "status": "Scheduled",
           "neutral": false,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -5.5,
           "spread_details": "DET -5.5",
           "total": 50.5,
@@ -1712,7 +1856,12 @@
               "teams_playing": 32,
               "error": null
             },
-            "venue": null,
+            "venue": {
+              "venue": "Ford Field",
+              "city": "Detroit",
+              "state": "MI",
+              "indoor": true
+            },
             "weather": null,
             "flags": []
           }
@@ -1729,24 +1878,10 @@
             "team_name": "Tennessee Titans",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
             "spread": 2.5,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": 8.5,
             "band": "dog +1.5..+2.5",
             "prob": 0.7409,
-            "push_risk": false
-          },
-          {
-            "event_id": "401873148",
-            "matchup": "ARI @ NO",
-            "kickoff": "2026-12-27T18:00Z",
-            "team_abbr": "NO",
-            "team_name": "New Orleans Saints",
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-            "spread": -6.5,
-            "source": "DraftKings",
-            "teased": -0.5,
-            "band": "fav -7.5..-6.5",
-            "prob": 0.7379,
             "push_risk": false
           },
           {
@@ -1757,7 +1892,7 @@
             "team_name": "Houston Texans",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
             "spread": -7.0,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": -1.0,
             "band": "fav -7.5..-6.5",
             "prob": 0.7194,
@@ -1771,7 +1906,7 @@
             "team_name": "Cincinnati Bengals",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
             "spread": -7.0,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": -1.0,
             "band": "fav -7.5..-6.5",
             "prob": 0.7194,
@@ -1785,7 +1920,7 @@
             "team_name": "Minnesota Vikings",
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
             "spread": -7.0,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": -1.0,
             "band": "fav -7.5..-6.5",
             "prob": 0.7194,
@@ -1794,12 +1929,12 @@
         ],
         "per_leg_rate": 0.7362,
         "per_leg_stderr": 0.0104,
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "provider_is_mine": false,
         "captured_at": null,
-        "max_price_best": -120,
+        "max_price_best": -114,
         "max_price_worst": -107,
-        "max_price_best_se": -113,
+        "max_price_best_se": -107,
         "at_my_books": [
           {
             "book": "BetMGM",
@@ -1810,13 +1945,13 @@
           {
             "book": "FanDuel",
             "playable": false,
-            "reason": "FanDuel quotes -134 on 2 legs, needs -113 \u2014 refused",
+            "reason": "FanDuel quotes -134 on 2 legs, needs -107 \u2014 refused",
             "quoted": -134
           }
         ],
         "playable": false,
-        "max_price_3": 155,
-        "max_price_3_se": 166,
+        "max_price_3": 161,
+        "max_price_3_se": 173,
         "at_my_books_3": [
           {
             "book": "BetMGM",
@@ -1827,7 +1962,7 @@
           {
             "book": "FanDuel",
             "playable": true,
-            "reason": "FanDuel 3-leg price unverified \u2014 need +166 or better",
+            "reason": "FanDuel 3-leg price unverified \u2014 need +173 or better",
             "quoted": null
           }
         ],
@@ -1842,7 +1977,7 @@
               "team_name": "Green Bay Packers",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
               "spread": 3.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7918,
@@ -1856,7 +1991,7 @@
               "team_name": "Los Angeles Rams",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
               "spread": 3.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7918,
@@ -1870,7 +2005,7 @@
               "team_name": "Tennessee Titans",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
               "spread": 2.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 12.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7918,
@@ -1884,7 +2019,7 @@
               "team_name": "Dallas Cowboys",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
               "spread": 3.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7918,
@@ -1898,7 +2033,7 @@
               "team_name": "Denver Broncos",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7719,
@@ -1912,7 +2047,7 @@
               "team_name": "Atlanta Falcons",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7719,
@@ -1926,7 +2061,7 @@
               "team_name": "Pittsburgh Steelers",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7719,
@@ -1940,7 +2075,7 @@
               "team_name": "Cleveland Browns",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7719,
@@ -1954,7 +2089,7 @@
               "team_name": "Kansas City Chiefs",
               "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7719,
@@ -1963,7 +2098,7 @@
           ],
           "per_leg_rate": 0.7918,
           "per_leg_stderr": 0.0071,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "provider_is_mine": false,
           "captured_at": null,
           "max_price_best": -168,
@@ -2337,10 +2472,10 @@
           "kickoff": "2026-12-23T19:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.0,
           "spread_details": "UL -3",
-          "total": 49.5,
+          "total": 48.5,
           "home": {
             "id": "55",
             "name": "Jacksonville State Gamecocks",
@@ -2431,7 +2566,7 @@
           "kickoff": "2026-12-23T22:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -10.0,
           "spread_details": "AF -10",
           "total": 54.5,
@@ -2441,7 +2576,7 @@
             "abbr": "AFA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
             "elo": 1443.2,
-            "moneyline": -355
+            "moneyline": -375
           },
           "away": {
             "id": "2636",
@@ -2449,7 +2584,7 @@
             "abbr": "UTSA",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
             "elo": 1643.4,
-            "moneyline": 280
+            "moneyline": 295
           },
           "legs": [
             {
@@ -2457,10 +2592,10 @@
               "team_id": "2636",
               "team_name": "UTSA Roadrunners",
               "team_abbr": "UTSA",
-              "odds": 280,
+              "odds": 295,
               "model_prob": 0.75986,
-              "implied_prob": 0.25222,
-              "edge_pp": 50.763828,
+              "implied_prob": 0.24281,
+              "edge_pp": 51.704407,
               "fair_odds": -316,
               "sample": 7.0,
               "team_sample": 8.0,
@@ -2474,10 +2609,10 @@
               "team_id": "2005",
               "team_name": "Air Force Falcons",
               "team_abbr": "AFA",
-              "odds": -355,
+              "odds": -375,
               "model_prob": 0.24014,
-              "implied_prob": 0.74778,
-              "edge_pp": -50.763828,
+              "implied_prob": 0.75719,
+              "edge_pp": -51.704407,
               "fair_odds": 316,
               "sample": 7.0,
               "team_sample": 7.0,
@@ -2514,20 +2649,8 @@
               "state": "TX",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 42.5,
-              "wind_mph": 16.5,
-              "gust_mph": 28.0,
-              "precip_pct": 0,
-              "snow_in": 0.0
-            },
-            "flags": [
-              {
-                "kind": "wind",
-                "severity": "high",
-                "text": "Wind 16 mph, gusting 28 \u2014 kicking and the deep ball suffer"
-              }
-            ]
+            "weather": null,
+            "flags": []
           }
         },
         {
@@ -2537,7 +2660,7 @@
           "kickoff": "2026-12-24T00:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -1.5,
           "spread_details": "ORST -1.5",
           "total": 64.5,
@@ -2620,13 +2743,7 @@
               "state": "CA",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 61.8,
-              "wind_mph": 7.6,
-              "gust_mph": 11.2,
-              "precip_pct": 0,
-              "snow_in": 0.0
-            },
+            "weather": null,
             "flags": []
           }
         },
@@ -2637,7 +2754,7 @@
           "kickoff": "2026-12-24T02:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.5,
           "spread_details": "LIB -3.5",
           "total": 43.5,
@@ -2731,7 +2848,7 @@
           "kickoff": "2026-12-24T19:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 1.5,
           "spread_details": "WYO -1.5",
           "total": 46.5,
@@ -2814,13 +2931,7 @@
               "state": "NM",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 34.1,
-              "wind_mph": 8.2,
-              "gust_mph": 13.6,
-              "precip_pct": 0,
-              "snow_in": 0.0
-            },
+            "weather": null,
             "flags": []
           }
         },
@@ -2831,7 +2942,7 @@
           "kickoff": "2026-12-25T00:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -2.5,
           "spread_details": "UNLV -2.5",
           "total": 50.5,
@@ -2841,7 +2952,7 @@
             "abbr": "UNLV",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
             "elo": 1621.9,
-            "moneyline": -142
+            "moneyline": -148
           },
           "away": {
             "id": "21",
@@ -2849,7 +2960,7 @@
             "abbr": "SDSU",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
             "elo": 1506.4,
-            "moneyline": 120
+            "moneyline": 124
           },
           "legs": [
             {
@@ -2857,10 +2968,10 @@
               "team_id": "21",
               "team_name": "San Diego State Aztecs",
               "team_abbr": "SDSU",
-              "odds": 120,
+              "odds": 124,
               "model_prob": 0.33966,
-              "implied_prob": 0.43651,
-              "edge_pp": -9.685193,
+              "implied_prob": 0.42794,
+              "edge_pp": -8.828436,
               "fair_odds": 194,
               "sample": 7.0,
               "team_sample": 8.0,
@@ -2874,10 +2985,10 @@
               "team_id": "2439",
               "team_name": "UNLV Rebels",
               "team_abbr": "UNLV",
-              "odds": -142,
+              "odds": -148,
               "model_prob": 0.66034,
-              "implied_prob": 0.56349,
-              "edge_pp": 9.685193,
+              "implied_prob": 0.57206,
+              "edge_pp": 8.828436,
               "fair_odds": -194,
               "sample": 7.0,
               "team_sample": 7.0,
@@ -2914,20 +3025,8 @@
               "state": "HI",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 79.2,
-              "wind_mph": 10.9,
-              "gust_mph": 28.6,
-              "precip_pct": 0,
-              "snow_in": 0.0
-            },
-            "flags": [
-              {
-                "kind": "wind",
-                "severity": "high",
-                "text": "Wind 11 mph, gusting 29 \u2014 kicking and the deep ball suffer"
-              }
-            ]
+            "weather": null,
+            "flags": []
           }
         },
         {
@@ -2937,7 +3036,7 @@
           "kickoff": "2026-12-26T17:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -2.5,
           "spread_details": "NU -2.5",
           "total": 42.5,
@@ -3020,13 +3119,7 @@
               "state": "NY",
               "indoor": false
             },
-            "weather": {
-              "temp_f": 30.1,
-              "wind_mph": 4.1,
-              "gust_mph": 4.5,
-              "precip_pct": 4,
-              "snow_in": 0.0
-            },
+            "weather": null,
             "flags": []
           }
         },
@@ -3037,7 +3130,7 @@
           "kickoff": "2026-12-26T19:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 4.5,
           "spread_details": "JMU -4.5",
           "total": 51.5,
@@ -3121,9 +3214,9 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 46.8,
-              "wind_mph": 15.4,
-              "gust_mph": 29.3,
+              "temp_f": 46.1,
+              "wind_mph": 14.8,
+              "gust_mph": 26.8,
               "precip_pct": 0,
               "snow_in": 0.0
             },
@@ -3131,7 +3224,7 @@
               {
                 "kind": "wind",
                 "severity": "high",
-                "text": "Wind 15 mph, gusting 29 \u2014 kicking and the deep ball suffer"
+                "text": "Wind 15 mph, gusting 27 \u2014 kicking and the deep ball suffer"
               }
             ]
           }
@@ -3143,7 +3236,7 @@
           "kickoff": "2026-12-26T20:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -6.5,
           "spread_details": "UNC -6.5",
           "total": 47.5,
@@ -3227,19 +3320,13 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 49.2,
-              "wind_mph": 8.0,
-              "gust_mph": 15.9,
+              "temp_f": 48.1,
+              "wind_mph": 7.4,
+              "gust_mph": 13.9,
               "precip_pct": 0,
               "snow_in": 0.0
             },
-            "flags": [
-              {
-                "kind": "wind",
-                "severity": "low",
-                "text": "Breezy: 8 mph, gusting 16"
-              }
-            ]
+            "flags": []
           }
         },
         {
@@ -3249,7 +3336,7 @@
           "kickoff": "2026-12-26T22:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.5,
           "spread_details": "MRSH -3.5",
           "total": 46.5,
@@ -3333,10 +3420,10 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 58.9,
-              "wind_mph": 5.4,
-              "gust_mph": 8.9,
-              "precip_pct": 3,
+              "temp_f": 58.6,
+              "wind_mph": 5.3,
+              "gust_mph": 10.1,
+              "precip_pct": 2,
               "snow_in": 0.0
             },
             "flags": []
@@ -3349,7 +3436,7 @@
           "kickoff": "2026-12-27T00:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.0,
           "spread_details": "UCF -3",
           "total": 41.5,
@@ -3433,9 +3520,9 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 63.1,
-              "wind_mph": 0.7,
-              "gust_mph": 0.7,
+              "temp_f": 63.0,
+              "wind_mph": 1.7,
+              "gust_mph": 1.1,
               "precip_pct": 0,
               "snow_in": 0.0
             },
@@ -3449,9 +3536,9 @@
           "kickoff": "2026-12-28T19:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
-          "spread": -2.5,
-          "spread_details": "VT -2.5",
+          "provider": "Draft Kings",
+          "spread": -1.5,
+          "spread_details": "VT -1.5",
           "total": 49.5,
           "home": {
             "id": "259",
@@ -3533,17 +3620,17 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 44.0,
-              "wind_mph": 19.4,
-              "gust_mph": 34.7,
-              "precip_pct": 15,
+              "temp_f": 43.9,
+              "wind_mph": 17.4,
+              "gust_mph": 32.0,
+              "precip_pct": 20,
               "snow_in": 0.0
             },
             "flags": [
               {
                 "kind": "wind",
                 "severity": "high",
-                "text": "Wind 19 mph, gusting 35 \u2014 kicking and the deep ball suffer"
+                "text": "Wind 17 mph, gusting 32 \u2014 kicking and the deep ball suffer"
               }
             ]
           }
@@ -3555,7 +3642,7 @@
           "kickoff": "2026-12-28T22:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -5.5,
           "spread_details": "ARIZ -5.5",
           "total": 51.5,
@@ -3639,10 +3726,10 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 71.4,
-              "wind_mph": 7.9,
-              "gust_mph": 8.3,
-              "precip_pct": 5,
+              "temp_f": 68.1,
+              "wind_mph": 13.2,
+              "gust_mph": 11.9,
+              "precip_pct": 7,
               "snow_in": 0.0
             },
             "flags": []
@@ -3655,7 +3742,7 @@
           "kickoff": "2026-12-29T19:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -14.5,
           "spread_details": "SC -14.5",
           "total": 46.5,
@@ -3739,9 +3826,9 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 40.8,
-              "wind_mph": 9.9,
-              "gust_mph": 29.3,
+              "temp_f": 41.9,
+              "wind_mph": 11.4,
+              "gust_mph": 22.6,
               "precip_pct": 20,
               "snow_in": 0.0
             },
@@ -3749,7 +3836,7 @@
               {
                 "kind": "wind",
                 "severity": "high",
-                "text": "Wind 10 mph, gusting 29 \u2014 kicking and the deep ball suffer"
+                "text": "Wind 11 mph, gusting 23 \u2014 kicking and the deep ball suffer"
               }
             ]
           }
@@ -3761,7 +3848,7 @@
           "kickoff": "2026-12-29T22:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -2.5,
           "spread_details": "CLEM -2.5",
           "total": 51.5,
@@ -3845,10 +3932,10 @@
               "indoor": false
             },
             "weather": {
-              "temp_f": 66.0,
-              "wind_mph": 8.0,
-              "gust_mph": 11.4,
-              "precip_pct": 1,
+              "temp_f": 66.6,
+              "wind_mph": 3.8,
+              "gust_mph": 6.0,
+              "precip_pct": 3,
               "snow_in": 0.0
             },
             "flags": []
@@ -3861,7 +3948,7 @@
           "kickoff": "2026-12-30T02:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.0,
           "spread_details": "ORE -3",
           "total": 56.5,
@@ -3955,7 +4042,7 @@
           "kickoff": "2026-12-30T16:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -7.5,
           "spread_details": "AUB -7.5",
           "total": 50.5,
@@ -4049,7 +4136,7 @@
           "kickoff": "2026-12-30T20:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.0,
           "spread_details": "UK -3",
           "total": 45.5,
@@ -4143,7 +4230,7 @@
           "kickoff": "2026-12-31T00:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 1.5,
           "spread_details": "MIA -1.5",
           "total": 59.5,
@@ -4237,7 +4324,7 @@
           "kickoff": "2026-12-31T17:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 3.0,
           "spread_details": "FLA -3",
           "total": 47.5,
@@ -4339,7 +4426,7 @@
           "kickoff": "2026-12-31T19:00Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -4.5,
           "spread_details": "UCLA -4.5",
           "total": 49.5,
@@ -4433,7 +4520,7 @@
           "kickoff": "2026-12-31T20:45Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": 1.5,
           "spread_details": "USC -1.5",
           "total": 61.5,
@@ -4527,7 +4614,7 @@
           "kickoff": "2027-01-01T00:30Z",
           "status": "Scheduled",
           "neutral": true,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "spread": -3.0,
           "spread_details": "MIZ -3",
           "total": 42.5,
@@ -4537,7 +4624,7 @@
             "abbr": "MIZ",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
             "elo": 1568.1,
-            "moneyline": -155
+            "moneyline": -148
           },
           "away": {
             "id": "239",
@@ -4545,7 +4632,7 @@
             "abbr": "BAY",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
             "elo": 1420.4,
-            "moneyline": 130
+            "moneyline": 124
           },
           "legs": [
             {
@@ -4553,10 +4640,10 @@
               "team_id": "239",
               "team_name": "Baylor Bears",
               "team_abbr": "BAY",
-              "odds": 130,
+              "odds": 124,
               "model_prob": 0.29929,
-              "implied_prob": 0.41701,
-              "edge_pp": -11.771377,
+              "implied_prob": 0.42794,
+              "edge_pp": -12.864677,
               "fair_odds": 234,
               "sample": 7.0,
               "team_sample": 7.0,
@@ -4570,10 +4657,10 @@
               "team_id": "142",
               "team_name": "Missouri Tigers",
               "team_abbr": "MIZ",
-              "odds": -155,
+              "odds": -148,
               "model_prob": 0.70071,
-              "implied_prob": 0.58299,
-              "edge_pp": 11.771377,
+              "implied_prob": 0.57206,
+              "edge_pp": 12.864677,
               "fair_odds": -234,
               "sample": 7.0,
               "team_sample": 7.0,
@@ -4626,7 +4713,7 @@
             "team_name": "San Diego State Aztecs",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
             "spread": 2.5,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": 8.5,
             "band": "dog +1.5..+2.5",
             "prob": 0.7063,
@@ -4640,7 +4727,7 @@
             "team_name": "Virginia Cavaliers",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
             "spread": 2.5,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": 8.5,
             "band": "dog +1.5..+2.5",
             "prob": 0.7063,
@@ -4654,7 +4741,7 @@
             "team_name": "North Carolina Tar Heels",
             "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
             "spread": -6.5,
-            "source": "DraftKings",
+            "source": "Draft Kings",
             "teased": -0.5,
             "band": "fav -7.5..-6.5",
             "prob": 0.7063,
@@ -4663,7 +4750,7 @@
         ],
         "per_leg_rate": 0.7063,
         "per_leg_stderr": 0.0196,
-        "provider": "DraftKings",
+        "provider": "Draft Kings",
         "provider_is_mine": false,
         "captured_at": null,
         "max_price_best": 101,
@@ -4711,7 +4798,7 @@
               "team_name": "New Mexico Lobos",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
               "spread": 3.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7723,
@@ -4725,7 +4812,7 @@
               "team_name": "San Diego State Aztecs",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
               "spread": 2.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 12.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7723,
@@ -4739,7 +4826,7 @@
               "team_name": "Virginia Cavaliers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
               "spread": 2.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 12.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7723,
@@ -4753,7 +4840,7 @@
               "team_name": "Central Michigan Chippewas",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
               "spread": 3.5,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.5,
               "band": "dog +1.5..+3.5",
               "prob": 0.7723,
@@ -4767,7 +4854,7 @@
               "team_name": "Jacksonville State Gamecocks",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7529,
@@ -4781,7 +4868,7 @@
               "team_name": "Air Force Falcons",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
               "spread": -10.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 0.0,
               "band": "fav -12.5..-8.5",
               "prob": 0.7529,
@@ -4795,7 +4882,7 @@
               "team_name": "Minnesota Golden Gophers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
               "spread": 3.0,
-              "source": "DraftKings",
+              "source": "Draft Kings",
               "teased": 13.0,
               "band": "dog +1.5..+3.5",
               "prob": 0.7529,
@@ -4804,7 +4891,7 @@
           ],
           "per_leg_rate": 0.7723,
           "per_leg_stderr": 0.0147,
-          "provider": "DraftKings",
+          "provider": "Draft Kings",
           "provider_is_mine": false,
           "captured_at": null,
           "max_price_best": -147,
@@ -4949,6 +5036,14 @@
           "prior_games": 14
         },
         {
+          "team_id": "264",
+          "name": "Washington Huskies",
+          "abbr": "WASH",
+          "elo": 1780.4,
+          "games": 4,
+          "prior_games": 13
+        },
+        {
           "team_id": "2294",
           "name": "Iowa Hawkeyes",
           "abbr": "IOWA",
@@ -4971,14 +5066,6 @@
           "elo": 1770.2,
           "games": 3,
           "prior_games": 15
-        },
-        {
-          "team_id": "264",
-          "name": "Washington Huskies",
-          "abbr": "WASH",
-          "elo": 1761.9,
-          "games": 3,
-          "prior_games": 13
         },
         {
           "team_id": "154",
@@ -5365,14 +5452,6 @@
           "prior_games": 12
         },
         {
-          "team_id": "9",
-          "name": "Arizona State Sun Devils",
-          "abbr": "ASU",
-          "elo": 1514.7,
-          "games": 3,
-          "prior_games": 13
-        },
-        {
           "team_id": "2711",
           "name": "Western Michigan Broncos",
           "abbr": "WMU",
@@ -5418,6 +5497,14 @@
           "abbr": "ECU",
           "elo": 1500.0,
           "games": 3,
+          "prior_games": 13
+        },
+        {
+          "team_id": "9",
+          "name": "Arizona State Sun Devils",
+          "abbr": "ASU",
+          "elo": 1496.2,
+          "games": 4,
           "prior_games": 13
         },
         {
@@ -6828,7 +6915,7 @@
         "prior_games_used": 4495,
         "history_seasons": "2021-2025",
         "top_division_teams": 150,
-        "completed_games": 226,
+        "completed_games": 227,
         "upcoming_games": 23,
         "rated_teams": 241,
         "elo": {
