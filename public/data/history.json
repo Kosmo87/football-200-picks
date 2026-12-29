@@ -19299,14 +19299,14 @@
       "logged_at": "2026-12-13T08:42:28+00:00",
       "open_odds": 370,
       "open_implied": 0.20422,
-      "close_odds": 425,
-      "close_implied": 0.18274,
+      "close_odds": 440,
+      "close_implied": 0.17766,
       "model_prob": 0.60307,
       "edge_pp": 39.884983,
       "sample": 4.0,
       "status": "open",
       "result": null,
-      "clv_pp": -2.15,
+      "clv_pp": -2.66,
       "graded_at": null
     },
     {
@@ -19347,14 +19347,14 @@
       "logged_at": "2026-12-13T08:42:28+00:00",
       "open_odds": -185,
       "open_implied": 0.62247,
-      "close_odds": -175,
-      "close_implied": 0.60924,
+      "close_odds": -185,
+      "close_implied": 0.62247,
       "model_prob": 0.7867,
       "edge_pp": 16.423618,
       "sample": 4.0,
       "status": "open",
       "result": null,
-      "clv_pp": -1.32,
+      "clv_pp": 0.0,
       "graded_at": null
     },
     {
@@ -20201,14 +20201,14 @@
       "logged_at": "2026-12-22T01:31:05+00:00",
       "open_odds": 220,
       "open_implied": 0.29984,
-      "close_odds": 300,
-      "close_implied": 0.24,
+      "close_odds": 320,
+      "close_implied": 0.22849,
       "model_prob": 0.55673,
       "edge_pp": 25.689452,
       "sample": 7.85,
       "status": "open",
       "result": null,
-      "clv_pp": -5.98,
+      "clv_pp": -7.13,
       "graded_at": null
     },
     {
@@ -20283,10 +20283,15 @@
       "model_prob": 0.73418,
       "edge_pp": 5.566375,
       "sample": 21.0,
-      "status": "open",
-      "result": null,
+      "status": "won",
+      "result": {
+        "home_abbr": "DET",
+        "away_abbr": "NYG",
+        "home_score": 17,
+        "away_score": 10
+      },
       "clv_pp": 0.0,
-      "graded_at": null
+      "graded_at": "2026-12-29T11:09:40+00:00"
     },
     {
       "id": "NCAAF:401874416:2439",
@@ -20514,14 +20519,14 @@
       "logged_at": "2026-12-29T03:00:19+00:00",
       "open_odds": 339,
       "open_implied": 0.21892,
-      "close_odds": 339,
-      "close_implied": 0.21892,
+      "close_odds": 360,
+      "close_implied": 0.20895,
       "model_prob": 0.27018,
       "edge_pp": 5.126063,
       "sample": 22.0,
       "status": "open",
       "result": null,
-      "clv_pp": 0.0,
+      "clv_pp": -1.0,
       "graded_at": null
     },
     {
@@ -20562,14 +20567,14 @@
       "logged_at": "2026-12-29T03:00:19+00:00",
       "open_odds": 180,
       "open_implied": 0.34252,
-      "close_odds": 180,
-      "close_implied": 0.34252,
+      "close_odds": 134,
+      "close_implied": 0.41042,
       "model_prob": 0.58669,
       "edge_pp": 24.416355,
       "sample": 21.0,
       "status": "open",
       "result": null,
-      "clv_pp": 0.0,
+      "clv_pp": 6.79,
       "graded_at": null
     },
     {
@@ -20667,24 +20672,48 @@
       "result": null,
       "clv_pp": 0.0,
       "graded_at": null
+    },
+    {
+      "id": "NFL:401873169:8",
+      "league": "NFL",
+      "event_id": "401873169",
+      "matchup": "DET @ CHI",
+      "kickoff": "2027-01-03T21:25Z",
+      "team_id": "8",
+      "team_abbr": "DET",
+      "team_name": "Detroit Lions",
+      "opp_abbr": "CHI",
+      "side": "away",
+      "logged_at": "2026-12-29T11:09:31+00:00",
+      "open_odds": 180,
+      "open_implied": 0.34285,
+      "close_odds": 180,
+      "close_implied": 0.34285,
+      "model_prob": 0.42468,
+      "edge_pp": 8.182958,
+      "sample": 22.0,
+      "status": "open",
+      "result": null,
+      "clv_pp": 0.0,
+      "graded_at": null
     }
   ],
   "summary": {
     "open": 25,
-    "won": 316,
+    "won": 317,
     "lost": 374,
     "pushed": 2,
-    "units": -12.26,
-    "roi_pct": -1.8,
-    "win_pct": 45.8,
+    "units": -11.85,
+    "roi_pct": -1.7,
+    "win_pct": 45.9,
     "avg_clv_pp": -0.11,
-    "beat_close_pct": 38.9,
+    "beat_close_pct": 38.8,
     "by_league": {
       "NFL": {
-        "won": 76,
+        "won": 77,
         "lost": 83,
-        "units": 15.75,
-        "roi_pct": 9.9
+        "units": 16.16,
+        "roi_pct": 10.1
       },
       "NCAAF": {
         "won": 240,
@@ -20694,5 +20723,5 @@
       }
     }
   },
-  "updated_at": "2026-12-29T03:00:29+00:00"
+  "updated_at": "2026-12-29T11:09:40+00:00"
 }
